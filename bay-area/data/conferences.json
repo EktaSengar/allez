@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "window": {
-    "from": "2026-12-10",
-    "to": "2027-02-08"
+    "from": "2026-12-11",
+    "to": "2027-02-09"
   },
   "source": "confs.tech (MIT) · developers.events (CC BY-NC 4.0)",
   "note": "Tech conferences in this city, from two open lists maintained by volunteers. Facts only: name, dates, city, topic, link — the line under each title is assembled from those, never copied. Kept apart from events-city.json because the licences differ; see DATA-LICENSE.md. Written daily by scripts/conferences.mjs, pruned by scripts/refresh.mjs.",
@@ -23,7 +23,7 @@
       "why": "A three-day conference on opensource in San Francisco, CA. Tickets and programme on its own site.",
       "url": "https://upstream.snowxa.com",
       "source": "confs.tech — tech-conferences/conference-data (MIT)",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -44,7 +44,7 @@
       "why": "A two-day conference on API in San Francisco, CA. Tickets and programme on its own site.",
       "url": "https://compute.daytona.io",
       "source": "confs.tech — tech-conferences/conference-data (MIT)",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -65,7 +65,112 @@
       "why": "A one-day conference on payments, open source, linux in San Francisco. Tickets and programme on its own site.",
       "url": "https://events.linuxfoundation.org/x402-payload-north-america/",
       "source": "developers.events — Developers Conferences Agenda (CC BY-NC 4.0)",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "conf-ai-devworld-2027-2027-02-09",
+      "title": "AI DevWorld 2027",
+      "emoji": "🤖",
+      "type": "event",
+      "categories": [
+        "tech"
+      ],
+      "zone": null,
+      "approx": "city",
+      "area": "Santa Clara, CA",
+      "start": "2027-02-09",
+      "end": "2027-02-11",
+      "why": "A three-day conference on AI, development, innovation in Santa Clara, CA. Tickets and programme on its own site.",
+      "url": "https://aidevworld.com/",
+      "source": "developers.events — Developers Conferences Agenda (CC BY-NC 4.0)",
+      "lastVerified": "2026-12-11",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "conf-developer-week-2027-02-09",
+      "title": "Developer Week",
+      "emoji": "💻",
+      "type": "event",
+      "categories": [
+        "tech"
+      ],
+      "zone": null,
+      "approx": "city",
+      "area": "Santa Clara, CA",
+      "start": "2027-02-09",
+      "end": "2027-02-11",
+      "why": "A three-day conference in Santa Clara, CA. Tickets and programme on its own site.",
+      "url": "https://www.developerweek.com",
+      "source": "confs.tech — tech-conferences/conference-data (MIT)",
+      "lastVerified": "2026-12-11",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "conf-developerweek-2027-2027-02-09",
+      "title": "DeveloperWeek 2027",
+      "emoji": "💻",
+      "type": "event",
+      "categories": [
+        "tech"
+      ],
+      "zone": null,
+      "approx": "city",
+      "area": "Santa Clara, CA",
+      "start": "2027-02-09",
+      "end": "2027-02-11",
+      "why": "A three-day conference on software, development in Santa Clara, CA. Tickets and programme on its own site.",
+      "url": "https://www.developerweek.com/",
+      "source": "developers.events — Developers Conferences Agenda (CC BY-NC 4.0)",
+      "lastVerified": "2026-12-11",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "conf-opsworld-2027-2027-02-09",
+      "title": "OpsWorld 2027",
+      "emoji": "💻",
+      "type": "event",
+      "categories": [
+        "tech"
+      ],
+      "zone": null,
+      "approx": "city",
+      "area": "Santa Clara, CA",
+      "start": "2027-02-09",
+      "end": "2027-02-11",
+      "why": "A three-day conference on DevOps, developer in Santa Clara, CA. Tickets and programme on its own site.",
+      "url": "https://www.developerweek.com/ai-devworld/",
+      "source": "developers.events — Developers Conferences Agenda (CC BY-NC 4.0)",
+      "lastVerified": "2026-12-11",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "conf-productworld-2027-02-09",
+      "title": "ProductWorld",
+      "emoji": "💻",
+      "type": "event",
+      "categories": [
+        "tech"
+      ],
+      "zone": null,
+      "approx": "city",
+      "area": "Santa Clara, CA",
+      "start": "2027-02-09",
+      "end": "2027-02-11",
+      "why": "A three-day conference on product in Santa Clara, CA. Tickets and programme on its own site.",
+      "url": "https://productworld.co",
+      "source": "confs.tech — tech-conferences/conference-data (MIT)",
+      "lastVerified": "2026-12-11",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3

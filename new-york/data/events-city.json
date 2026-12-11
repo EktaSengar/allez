@@ -1,479 +1,16 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "window": {
-    "from": "2026-12-10",
-    "to": "2027-02-08"
+    "from": "2026-12-11",
+    "to": "2027-02-09"
   },
   "source": "NYC Permitted Event Information (data.cityofnewyork.us) · Luma — New York",
   "note": "What the sources that publish say is on. Facts with a source and no opinion — these land in the \"sourced\" tier, below anything a person wrote. Which halves ran is what the pack declares in `City.events` and `City.luma`; the tech and AI evenings go to practices.json instead, and LUMA_TECH in scripts/ics.mjs is the one line that decides which file an evening lands in.",
   "counts": {
-    "permits": 27,
-    "luma": 42
+    "permits": 28,
+    "luma": 41
   },
   "items": [
-    {
-      "id": "permits-898922",
-      "title": "Columbia Thursday Sunday Greenmarket",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "morningside-heights",
-      "area": "Broadway, West 113th Street to West 116th Street",
-      "coords": [
-        40.80705,
-        -73.9646
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-31",
-      "days": [
-        0,
-        4
-      ],
-      "why": "Farmers Market on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.80705&mlon=-73.9646#map=18/40.80705/-73.9646",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "e/e4/West_116th_Street_-_Morningside.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-976112",
-      "title": "Saratoga Water",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "midtown-times-square",
-      "area": "Broadway, West 48th Street to West 49th Street",
-      "coords": [
-        40.76046,
-        -73.98467
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-11",
-      "why": "Plaza Event on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.76046&mlon=-73.98467#map=18/40.76046/-73.98467",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "permits-982959",
-      "title": "Astor Place Hanukkah Celebration Menorah Lighting",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "greenwich-village",
-      "area": "East 8th Street, 4th Avenue to Lafayette Street",
-      "coords": [
-        40.72997,
-        -73.99093
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "Plaza Event on East 8th Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.72997&mlon=-73.99093#map=18/40.72997/-73.99093",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "c/c4/Greenwich_Village_(27483343909).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-992389",
-      "title": "NYE x America 250 Activation",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "midtown-times-square",
-      "area": "Broadway, West 42nd Street to West 43rd Street",
-      "coords": [
-        40.7562,
-        -73.98629
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-29",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "why": "Plaza Partner Event on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.7562&mlon=-73.98629#map=18/40.7562/-73.98629",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "luma-evtXES00JMgSeBy5rs",
-      "title": "404: FORMAT NOT FOUND",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "greenpoint",
-      "area": "The Lighthouse Campus, 58 Kent St, Brooklyn, NY 11222, USA",
-      "coords": [
-        40.7303597,
-        -73.9586928
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "The Lighthouse’s first film festival December 10, 2026 · Brooklyn The two-chair interview. The overhead food shot. The music video that stopped being strange. Every format has its habits. Let’s break a few. We invited Creators, filmmakers and the boldest of storytellers to answer an open national call: make a short of ",
-      "url": "https://luma.com/the-su5d",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "9/90/735_Manhattan_Av_Grnpt_jeh.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtU49VHXLzdNDvAhU",
-      "title": "build night",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "midtown-south-flatiron-union-square",
-      "area": null,
-      "coords": [
-        40.74410383748318,
-        -73.98482455791223
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "that project you keep saying you’ll get to someday? Bring it to Build Night. this is an evening to make time for your own ideas, whether you’re starting an app, sketching a design, writing a first draft, updating your portfolio, or picking up something you set aside. you can arrive with a clear plan or just a thought y",
-      "url": "https://luma.com/yimkbptw",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "1/10/Empire_State_Building_with_1WTC_in_background.png",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evt2vM9BSfE2OcJIno",
-      "title": "Artifice: Operating Conditions",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "tribeca-civic-center",
-      "area": "Onassis ONX, 390 Broadway Floor 4, New York, NY 10013, USA",
-      "coords": [
-        40.7182333,
-        -74.0026819
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "OPERATING CONDITIONS Installations + Performances Thursday, December 10 · 6–10 PM · Onassis ONX, Tribeca Doors at 6 PM Artifice’s end-of-year benefit centers on installations and live performances, curated by Danielle Paterson. Operating Conditions explores how people and machines shape one another’s behaviour, and how",
-      "url": "https://luma.com/os7vnojb",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "8/8d/Tribeca,_New_York_(51521771723).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtDqfX20u6kHQiNfP",
-      "title": "Double Diamond x Designers & Machines",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "chinatown-two-bridges",
-      "area": null,
-      "coords": [
-        40.71733374824195,
-        -73.99513707579844
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "Double Diamond, NYC's favorite live design podcast and event series, is teaming up with SF's favorite design event series, Designers & Machines, for an incredible night of demos and talks to close out the year. This special collab brings designers and builders to the stage to demo something they've made and share how t",
-      "url": "https://luma.com/double-diamond-dec-2026",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtQiePcXsQoLBdfIc",
-      "title": "New York Free From Catcalling",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "east-williamsburg",
-      "area": "56 Bogart St #120, Brooklyn, NY 11206, USA",
-      "coords": [
-        40.705829900000005,
-        -73.93325039999999
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "Imagine that street harassment didn't exist. How would your life be different? Chalk Back and Catcalls of NYC, alongside the Mayor's Office to End Gender-Based Violence (ENDGBV) and the Commission on Gender Equity (CGE), Right to Be, Vital Voices, Survivor Love Letter and me too. International are coming together to ho",
-      "url": "https://luma.com/c98wt6kc",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "9/9b/Knickerbocker_north.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtEZrYadmpMFVdLRJ",
-      "title": "Take This Offline: Women's Happy Hour",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "downtown-brooklyn-dumbo-boerum-hill",
-      "area": "68 Jay St, Brooklyn, NY 11201, USA",
-      "coords": [
-        40.7030214,
-        -73.986803
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "This one's full. Get invited to the next one: offscriptcards.com/pages/events You usually run the room. Tonight, you’re a guest. Welcome to a happy hour for women in marketing, comms and events. You plan the launches, shape the story, and make everyone else’s big moments happen. This night is about yours. A curated roo",
-      "url": "https://luma.com/wg4iqahy",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "d/dd/Brooklyn_skyline.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtQbwLW253IulStb4",
-      "title": "Dieux Presents: Cold Weather, Hot Takes!",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "gramercy",
-      "area": "NeueHouse Madison Square, 110 E 25th St, New York, NY 10010, USA",
-      "coords": [
-        40.7410448,
-        -73.9848854
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "Join us at NeueHouse for a winter special comedy show hosted by Peyton Dix, with comedians Rachel Coster, Jo Sunday, Conor Janda, Jackson McLaskey, Marley Gotterer and Sydnee Washington. Cure your winter blues with an evening of hot takes, big laughs, sweet treats, and skincare! ✨ Doors open at 6:30 ✨ Show begins at 7:",
-      "url": "https://luma.com/neuehousexdieux-cwht",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "0/0d/Gramercy-park-2007.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtQnuK9gZxjlnTHpA",
-      "title": "Past, Present & Future XII: 2026 FF FUND + Judson Van Lier Fellowship Recipients Celebration",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "park-slope",
-      "area": "Finback Brooklyn, 545 President St, Brooklyn, NY 11215, USA",
-      "coords": [
-        40.6774565,
-        -73.9847935
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "A celebration of this year’s 13 Franklin Furnace grant recipients across three categories: the FUND for Performance Art, the XENO Prizes for Performance Art and Artist’s Books, and the Jacki Apple Award in Performance and Artist Projects. Judson Commons will also join us to introduce its 2026–27 Notes Towards New York ",
-      "url": "https://luma.com/c4kvcivb",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "a/a3/Park_Slope_-_Brooklyn_(55268725540).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtnGDEJVvv6ilB0bQ",
-      "title": "Stories We Keep — Exhibition Opening",
-      "emoji": "🖼️",
-      "type": "event",
-      "categories": [
-        "art"
-      ],
-      "zone": "east-village",
-      "area": "159 2nd Ave, New York, NY 10003, USA",
-      "coords": [
-        40.7298046,
-        -73.987158
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "Join us for the opening of Stories We Keep, the inaugural group exhibition at Little Story Photobooth & Art Space. Through photography, objects, and personal archives, the exhibition celebrates the small, personal narratives that make up our lives—stories of memory, identity, love, relationships, and the everyday. Come",
-      "url": "https://luma.com/7q6gaj46",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "d/d9/East_Village_Second_Avenue.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evt48hPSR3IV01nmeh",
-      "title": "winter wellness ritual: 12 magical nights & crafty wish tins!",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "williamsburg",
-      "area": "Mya Coffee, Bakery and Wine Bar, 46 Roebling St, Brooklyn, NY 11211, USA",
-      "coords": [
-        40.7176458,
-        -73.9539972
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "reflect on your biggest, juiciest wishes for 2027, and make a sparkly tin to keep them in :) this month, our workshop is inspired by the 12 magical nights, or rauhnächte, a sacred time between the winter solstice and the new year rooted in ancient germanic, nordic, and pre-christian traditions. this period was seen as ",
-      "url": "https://luma.com/rcfq7kn1",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "e/ee/WilliamsburgBK.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtYpxVXy5NAJStQPq",
-      "title": "RMS & Friends | EARLY ALBUM LISTENING SESSION",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "bedford-stuyvesant-west",
-      "area": "Los Depressos Recording Studio, 1271A Fulton St, Brooklyn, NY 11216, USA",
-      "coords": [
-        40.680645399999996,
-        -73.9505049
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "RMS & FRIENDS is back for year 2 - this year as a community listening session and conversation space to nerd out about unreleased music. Join us for an early listening session / breakdown of part 1 of my upcoming album THE ASCENDER. The legend Nory will also play you his upcoming music and breakdown the audio/visuals. ",
-      "url": "https://luma.com/zzzdrsjw",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "3/34/Bedstuybrownstone1.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtnPv4468vpFQYz4B",
-      "title": "SPECS Salon",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "midtown-south-flatiron-union-square",
-      "area": null,
-      "coords": [
-        40.73799802749736,
-        -73.99090642419671
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "For one night, SPECS Salon becomes an intimate café and listening room, bringing together a curated group of creators, founders, and cultural innovators over great bites, drinks, and an all-vinyl DJ set. In Perspective is a year-end gathering for looking back with clarity and looking ahead with intention. Through thoug",
-      "url": "https://luma.com/4c5ognfg",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "1/10/Empire_State_Building_with_1WTC_in_background.png",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtB8evh56BVfNCryo",
-      "title": "First Things First",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "ridgewood",
-      "area": "UnionDocs, 3-52 Onderdonk Ave, Ridgewood, NY 11385, USA",
-      "coords": [
-        40.7083007,
-        -73.9149706
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "why": "We are thrilled to present a showcase of live, audio-driven performances by the eight artists in this year's Audio & Performance Lab, December 10th and 11th. Over the past three months, the Lab has brought together a group of multidisciplinary artists: Grace Fruauff Traciana Graves Khatia Maglakelidze Joni Murphy Xi Na",
-      "url": "https://luma.com/prpmii8m",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "b/ba/MyrtleAvenue.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtMCRDpji7AKIsen9",
-      "title": "Founders & Funders NYC Holiday Party",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "lower-east-side",
-      "area": null,
-      "coords": [
-        40.7217676069382,
-        -73.98533239909969
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-11",
-      "why": "2026 was a big year, and you made it happen. Now it’s time to celebrate. Join the founders, operators, investors, and builders who keep New York’s startup scene moving for an evening of great food, excellent drinks, and music that keeps the energy high from the first toast to the last. Whether you’ve been building sinc",
-      "url": "https://luma.com/oggjcok5",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "b/b9/Orchard_St_looking_south_at_Rivington_St.jpg",
-      "ik": "c"
-    },
     {
       "id": "permits-898931",
       "title": "97 Street Greenmarket Friday",
@@ -496,7 +33,7 @@
       "why": "Farmers Market on West 97th Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.79415&mlon=-73.96845#map=18/40.79415/-73.96845",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -522,7 +59,7 @@
       "why": "Parade on Audubon Avenue in Manhattan, permitted by the Police Department. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.84898&mlon=-73.93216#map=18/40.84898/-73.93216",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -548,12 +85,45 @@
       "why": "Parade on Bleecker Street in Brooklyn, permitted by the Police Department. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.70087&mlon=-73.91558#map=18/40.70087/-73.91558",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "f/f9/Knickerbocker_south_of_park.jpg",
       "ik": "c"
+    },
+    {
+      "id": "permits-992389",
+      "title": "NYE x America 250 Activation",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "midtown-times-square",
+      "area": "Broadway, West 42nd Street to West 43rd Street",
+      "coords": [
+        40.7562,
+        -73.98629
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-29",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "why": "Plaza Partner Event on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.7562&mlon=-73.98629#map=18/40.7562/-73.98629",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-11",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3
     },
     {
       "id": "luma-evtFxA0pfRV59srZhg",
@@ -574,7 +144,7 @@
       "why": "Grains de Verre — New York Pop-Up Join us for three days of Grains de Verre in New York, celebrating the Ukrainian jewelry and accessories brand founded in Odesa and known for its bold, playful, and sculptural designs. We’re kicking things off on Friday, December 11, with a special Opening Night. Join us for an evening",
       "url": "https://luma.com/iw1voeq2",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "1/10/Empire_State_Building_with_1WTC_in_background.png",
@@ -599,7 +169,7 @@
       "why": "Saved Notes is a creative social made by Alcove, in collaboration with Craft: a place to gather your thoughts & big ideas. Remember the last time you had a flash of inspiration or heard a great suggestion from a friend and immediately jotted it down in your notes, only to have it to drift away to the island of long los",
       "url": "https://luma.com/o7dr5oql",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "d/dd/Brooklyn_skyline.jpg",
@@ -624,7 +194,7 @@
       "why": "Join us for the opening reception of Small Hours, our holiday exhibition of small works by 60 artists, chosen from more than 300 applications to our open call. Every piece is small enough to hold in two hands, and made for that scale rather than reduced to it. Artists showing for the first time hang beside artists with",
       "url": "https://luma.com/uivksf21",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
@@ -649,7 +219,7 @@
       "why": "☿ Show dates: December 11–20, 2026 ☿ Opening: Friday, December 11, 6:00 - 8:30 PM Location: Accent Sisters (89 5th Ave, #702, New York, NY) Community workshop: Kashi Nanavati & Jiaba Supper Club, Saturday, December 12, 6:00 PM As Above So Below: Magic in the Digital Age is a gathering towards a shared ritual: to create",
       "url": "https://luma.com/accentisa-iy4o",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "1/10/Empire_State_Building_with_1WTC_in_background.png",
@@ -674,7 +244,7 @@
       "why": "Idle Hands is pleased to present the opening of Prior to Mind, a new three-channel audiovisual installation by artist Zain Alam, developed through Cycle Two of the Idle Hands Incubation Award. Tracing the choreography of hands across religious traditions, Prior to Mind explores the musicality of ritual and the gestures",
       "url": "https://luma.com/aw44vdmx",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "e/ee/WilliamsburgBK.jpg",
@@ -699,10 +269,35 @@
       "why": "✨ Una noche de Yoga gratuita en Español ✨ ✨ A free night of Yoga in Spanish ✨ Yoga Pa' Ti, Pa' Mi es una práctica de Vinyasa que explora la conexión entre cómo nos movemos sobre el mat y cómo nos desenvolvemos en la vida. A través de asana, la respiración y la reflexión, exploraremos cómo la estabilidad física, el equi",
       "url": "https://luma.com/ut3mdc67",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/c4/Greenwich_Village_(27483343909).jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtpIs4oRrT3vyjjdS",
+      "title": "Just Indo-Spanish Dinner by Jason Soekarno",
+      "emoji": "☕",
+      "type": "event",
+      "categories": [
+        "food"
+      ],
+      "zone": "carroll-gardens-cobble-hill-gowanus-red-hook",
+      "area": "304 Bond St, Brooklyn, NY 11231, USA",
+      "coords": [
+        40.6803397,
+        -73.98945359999999
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "why": "Just Dinner is Studio Bumi's communal dining series, rooted in commensality: the simple, universal practice of eating together at one table. Each dinner follows a guided, repeatable format built around shared plates, thoughtful pacing, and intentional moments of connection. An Indonesian-Spanish dinner inspired by a ch",
+      "url": "https://luma.com/dinnerdec11",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "2/2e/Carroll_Gardens_Clin4_gardens_jeh.jpg",
       "ik": "c"
     },
     {
@@ -724,7 +319,7 @@
       "why": "UPDATE: Current average age: Men (31) Women (31) Meet singles in NYC, and invite your friends too. Meet singles in NYC, and invite your friends too. By popular demand, the mixer is back 🪩 Come for a night out in midtown with a few games, missions and secret matchmaking from your friends to help you meet people. It's l",
       "url": "https://luma.com/15h342qx",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "d/da/Lexington_and_E_36th.jpg",
@@ -749,7 +344,7 @@
       "why": "Join us for the premiere screening of Brooklyn, Harlem, LES, a new independent comedy series created by writer and director LaChelle Chrysanne. Over the past year, a community of New York actors, filmmakers, crew members, local businesses, friends, and supporters came together to independently produce four short episod",
       "url": "https://luma.com/gurhact6",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3
     },
@@ -772,7 +367,7 @@
       "why": "DTC Wrapped 2026 The people. The wins. The after-hours. 2026 was a big year for ecommerce, and we think the people behind it deserve a night of their own. Join us in NYC for the first-ever 1800DTC Wrapped Gala, celebrating the vendors who showed up, made moves, and helped shape the industry this year. Expect cocktails,",
       "url": "https://luma.com/tmoro9go",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "0/0d/Gramercy-park-2007.jpg",
@@ -797,7 +392,7 @@
       "why": "We are thrilled to present a showcase of live, audio-driven performances by the eight artists in this year's Audio & Performance Lab, December 10th and 11th. Over the past three months, the Lab has brought together a group of multidisciplinary artists: Grace Fruauff Traciana Graves Khatia Maglakelidze Joni Murphy Xi Na",
       "url": "https://luma.com/bcf62nbl",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "b/ba/MyrtleAvenue.jpg",
@@ -825,7 +420,7 @@
       "why": "Farmers Market on East 82nd Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.77382&mlon=-73.95014#map=18/40.77382/-73.95014",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -854,7 +449,7 @@
       "why": "Farmers Market on Isham Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.86944&mlon=-73.92061#map=18/40.86944/-73.92061",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -883,7 +478,7 @@
       "why": "Farmers Market on West 23rd Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.74591&mlon=-73.99991#map=18/40.74591/-73.99991",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -913,7 +508,7 @@
       "why": "Open Street Partner Event on 31st Avenue in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.7632&mlon=-73.92108#map=18/40.7632/-73.92108",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -939,11 +534,63 @@
       "why": "Parade on Amboy Road in Staten Island, permitted by the Police Department. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.51636&mlon=-74.23286#map=18/40.51636/-74.23286",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "2/23/Tottenville.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-992166",
+      "title": "Our Lady of Guadalue Procession",
+      "emoji": "🎉",
+      "type": "event",
+      "categories": [
+        "festival"
+      ],
+      "zone": "east-flatbush-erasmus",
+      "area": "Parkside Avenue, Flatbush Avenue to Bedford Avenue",
+      "coords": [
+        40.65576,
+        -73.95812
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "why": "Parade on Parkside Avenue in Brooklyn, permitted by the Police Department. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.65576&mlon=-73.95812#map=18/40.65576/-73.95812",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-11",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "9/99/PS_181_New_York_Av_jeh.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-992371",
+      "title": "Procession Guadalupana 2026",
+      "emoji": "🎉",
+      "type": "event",
+      "categories": [
+        "festival"
+      ],
+      "zone": "west-village",
+      "area": "West 14th Street, West 14th Street to 8th Avenue",
+      "coords": [
+        40.73978,
+        -74.0026
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "why": "Parade on West 14th Street in Manhattan, permitted by the Police Department. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.73978&mlon=-74.0026#map=18/40.73978/-74.0026",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-11",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "9/9d/2_Horatio_Street_NYC_Summer_from_the_North.jpg",
       "ik": "c"
     },
     {
@@ -968,7 +615,7 @@
       "why": "Plaza Event on Church Avenue in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.6428&mlon=-73.97944#map=18/40.6428/-73.97944",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -994,37 +641,11 @@
       "why": "Plaza Event on 235th Street in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.76872&mlon=-73.74898#map=18/40.76872/-73.74898",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "7/72/National_Art_League_44-21_Douglaston_Pkwy_jeh.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-988689",
-      "title": "Little Caribbean Holiday Market",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "prospect-park",
-      "area": "Washington Avenue, Empire Boulevard to Sterling Street",
-      "coords": [
-        40.6629,
-        -73.96091
-      ],
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "why": "Plaza Partner Event on Washington Avenue in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.6629&mlon=-73.96091#map=18/40.6629/-73.96091",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "3/3a/Prospect_Park_New_York_October_2015_003.jpg",
       "ik": "c"
     },
     {
@@ -1046,11 +667,62 @@
       "why": "Plaza Partner Event on Lafayette Avenue in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.68706&mlon=-73.9759#map=18/40.68706/-73.9759",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "7/7d/144_South_Oxford_Street.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-988689",
+      "title": "Little Caribbean Holiday Market",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "prospect-park",
+      "area": "Washington Avenue, Empire Boulevard to Sterling Street",
+      "coords": [
+        40.6629,
+        -73.96091
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "why": "Plaza Partner Event on Washington Avenue in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.6629&mlon=-73.96091#map=18/40.6629/-73.96091",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-11",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "3/3a/Prospect_Park_New_York_October_2015_003.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtBi1yo3Sn1OQ0HSr",
+      "title": "4.2 Miles for Jacky #JackysRun",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "west-village",
+      "area": null,
+      "coords": [
+        40.73307552604798,
+        -74.01470045354095
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "why": "Join us for a 4.2 mile community run and walk at Pier 45 in Hudson River Park to honor the life of Jacky (Liang Jie Cai). This is a free, untimed event. Run it, walk it, or do a little of both. Every pace is welcome. Schedule: 11:00 AM: Check-in 11:15 AM: Welcome and stretch 11:25 AM: Moment of silence 11:30 AM: Run be",
+      "url": "https://luma.com/kxhq11no",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "9/9d/2_Horatio_Street_NYC_Summer_from_the_North.jpg",
       "ik": "c"
     },
     {
@@ -1072,10 +744,35 @@
       "why": "Come dance with Fada! 🧚 We’re bringing Brazilian funk to the pole for a beginner-friendly class at Goodside Studios in Manhattan. First time on the pole? You’re in the right place. 💗 We’ll start with a guided pole dance class set to a Brazilian funk playlist curated by Fada. After class, stick around to meet new frie",
       "url": "https://luma.com/u97pjt6d",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evt8tXOwqnSO6FSB14",
+      "title": "DT HOLIDAY PORTRAITS NEW YORK",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "soho-little-italy-hudson-square",
+      "area": "176 Spring St, New York, NY 10012, USA",
+      "coords": [
+        40.7246442,
+        -74.0024186
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "why": "Black Santa is coming to Denim Tears. Bring the kids for a Polaroid portrait with Santa ft. Timberland. Saturday + Sunday, December 12 + 13, 12PM-4PM, in-store at 176 Spring St. One Polaroid per family. Hosted by Denim Tears",
+      "url": "https://luma.com/t08nqcgd",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "3/34/Cast_Iron_Grand_Crosby_jeh_crop.jpg",
       "ik": "c"
     },
     {
@@ -1097,10 +794,35 @@
       "why": "Lower East Side Holiday Market 🎄❤️ Hosted by KEM NYC × Essex Market Join us for an afternoon of holiday shopping, good food, and community at the Lower East Side Holiday Market! This holiday season, we're bringing together a thoughtfully curated group of small businesses, independent makers, creatives, and food vendor",
       "url": "https://luma.com/gjmk03bz",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "b/b9/Orchard_St_looking_south_at_Rivington_St.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evty0VR1ubznWxby92",
+      "title": "SAVE FACE EXHIBITION & PANEL TALK",
+      "emoji": "🖼️",
+      "type": "event",
+      "categories": [
+        "art"
+      ],
+      "zone": "soho-little-italy-hudson-square",
+      "area": "66 Greene St, New York, NY 10012, USA",
+      "coords": [
+        40.723031999999996,
+        -74.0007396
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "why": "66 GREENE AND BERNARDO MARTINS PRESENT SAVE FACE, AN EXHIBITION CELEBRATING THE RELEASE OF MARTINS’ LATEST PUBLICATION, ACCOMPANIED BY A PANEL DISCUSSION EXPLORING ARTIFICIAL INTELLIGENCE AND THE UNDERGROUND. WITH EXHIBITION SUPPORT FROM PROJEKT BLANK. SATURDAY, DECEMBER 12, 2026 EXHIBITION 12–7 PM PANEL TALK 1–2 PM HO",
+      "url": "https://luma.com/saveface-exhibition",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "3/34/Cast_Iron_Grand_Crosby_jeh_crop.jpg",
       "ik": "c"
     },
     {
@@ -1122,7 +844,7 @@
       "why": "For a limited time, we're opening the archive. Discover exclusive holiday offers across signature pieces, samples, familiar favorites, and new additions for up to 60% off. A little something from us to you. Hosted by Kwasi Paul",
       "url": "https://luma.com/f4cr39tu",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "3/34/Bedstuybrownstone1.jpg",
@@ -1147,7 +869,7 @@
       "why": "Join TORRAS and artist VEXX for a cozy, holiday-themed afternoon of art, making and connection at Verci. This intimate gathering brings NYC creatives together to celebrate the TORRAS × VEXX collaboration and close out the year in good company. The afternoon unfolds in two sessions. Session 1: Discover & Connect Get a f",
       "url": "https://luma.com/verci-atu2",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "0/0d/Gramercy-park-2007.jpg",
@@ -1172,7 +894,7 @@
       "why": "This event page is for the Saturday, December 12 from 2-4pm TGNC Open Gym presented by BCPC and Basketdolls! Dates and times for other BCPC Open Gyms may differ so please check listings individually. Guidance This is a free-flowing, social basketball event featuring half-court play and centering TGNC-identifying adults",
       "url": "https://luma.com/TGNCOG1212",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "f/f0/SpringMorningFront.jpg",
@@ -1197,7 +919,7 @@
       "why": "Join us for our final pop-up of 2026 as we celebrate the holiday season and explore how winemakers are finding creative, unexpected ways to adapt to a changing world. Anju Wines and Modern Liability are coming together in the cozy backyard of Plus de Vin for a festive tasting of four thoughtfully curated wines from aro",
       "url": "https://luma.com/t3fdfxmq",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "9/9b/Knickerbocker_north.jpg",
@@ -1222,7 +944,7 @@
       "why": "NEW YORK, NY — Ethan Cohen Gallery is pleased to celebrate the publication of Phytobiosomes, a new art book by New York–based Greek-American artist Costas Picadas, with an evening of art, conversation and a book signing on Saturday, December 12, 2026, from 4:00 to 7:00 PM at the gallery’s 225 West 17th Street location ",
       "url": "https://luma.com/chkbg07v",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "f/f9/Chelsea1217.JPG",
@@ -1247,7 +969,7 @@
       "why": "Step into the world of Cyber Cafeִ🪽་༘࿐𝄞𝄢℘ … a place to engage with creative technology from a decolonial, artistic, and hands-on perspective. It’s a place to create art, see exhibit pieces, meet people, have critical discussions, learn new skills, and enjoy food & drink. For this session of kashi.archive’s Cyber Caf",
       "url": "https://luma.com/accentisa-sltn",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "1/10/Empire_State_Building_with_1WTC_in_background.png",
@@ -1272,10 +994,40 @@
       "why": "Must something be flawless to be perfect? Can imperfection itself become a source of beauty? Unlike some Western artistic traditions that have often emphasized ideal proportions, symmetry, and perfection, certain Japanese aesthetic traditions embrace imperfection, asymmetry, and impermanence. From the simplicity of Zen",
       "url": "https://luma.com/64cobva7",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_(15351915006).jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-898922",
+      "title": "Columbia Thursday Sunday Greenmarket",
+      "emoji": "🥕",
+      "type": "event",
+      "categories": [
+        "market"
+      ],
+      "zone": "morningside-heights",
+      "area": "Broadway, West 113th Street to West 116th Street",
+      "coords": [
+        40.80705,
+        -73.9646
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-31",
+      "days": [
+        0,
+        4
+      ],
+      "why": "Farmers Market on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.80705&mlon=-73.9646#map=18/40.80705/-73.9646",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-11",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "e/e4/West_116th_Street_-_Morningside.jpg",
       "ik": "c"
     },
     {
@@ -1300,7 +1052,7 @@
       "why": "Farmers Market on 79th Street in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.75406&mlon=-73.88793#map=18/40.75406/-73.88793",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -1329,11 +1081,40 @@
       "why": "Farmers Market on Cortelyou Road in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.64063&mlon=-73.96574#map=18/40.64063/-73.96574",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "f/f1/RPDC_Flatbush_jeh.JPG",
+      "ik": "c"
+    },
+    {
+      "id": "permits-898942",
+      "title": "Carroll Gardens Greenmarket Sunday",
+      "emoji": "🥕",
+      "type": "event",
+      "categories": [
+        "market"
+      ],
+      "zone": "carroll-gardens-cobble-hill-gowanus-red-hook",
+      "area": "Carroll Street, Smith Street to Court Street",
+      "coords": [
+        40.6806,
+        -73.99536
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-27",
+      "days": [
+        0
+      ],
+      "why": "Farmers Market on Carroll Street in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.6806&mlon=-73.99536#map=18/40.6806/-73.99536",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-11",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "2/2e/Carroll_Gardens_Clin4_gardens_jeh.jpg",
       "ik": "c"
     },
     {
@@ -1358,7 +1139,7 @@
       "why": "Farmers Market on Queens Boulevard in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.72251&mlon=-73.84694#map=18/40.72251/-73.84694",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -1387,40 +1168,11 @@
       "why": "Farmers Market on 4th Street in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.67219&mlon=-73.98379#map=18/40.67219/-73.98379",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "a/a3/Park_Slope_-_Brooklyn_(55268725540).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-898942",
-      "title": "Carroll Gardens Greenmarket Sunday",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "carroll-gardens-cobble-hill-gowanus-red-hook",
-      "area": "Carroll Street, Smith Street to Court Street",
-      "coords": [
-        40.6806,
-        -73.99536
-      ],
-      "start": "2026-12-13",
-      "end": "2026-12-27",
-      "days": [
-        0
-      ],
-      "why": "Farmers Market on Carroll Street in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.6806&mlon=-73.99536#map=18/40.6806/-73.99536",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "2/2e/Carroll_Gardens_Clin4_gardens_jeh.jpg",
       "ik": "c"
     },
     {
@@ -1442,7 +1194,7 @@
       "why": "In the span of just one month, the AAPI community has had to endure the pain of three tragic losses. Jacky Jie Cai Liang. Jin Yu. Shao Ling Huang. As we mourn at this difficult time, we want to create a space for the AAPI community to come together to grieve, to remember, to heal, and to create. 11am - Door Open Settle",
       "url": "https://luma.com/ux21vqwz",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "3/34/Cast_Iron_Grand_Crosby_jeh_crop.jpg",
@@ -1467,7 +1219,7 @@
       "why": "Come celebrate the season with fellow scribes! This year's fair is packed with things to do and see: live demos & mini workshops member tables + gallery vendors raffles and silent auction free supplies (bring something to donate, or take some home!) and more! Can't wait to see you there! Hosted by Laura Ng & Chi Nguyen",
       "url": "https://luma.com/bu28kobr",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "0/0d/Gramercy-park-2007.jpg",
@@ -1492,7 +1244,7 @@
       "why": "Skip the graham crackers and build a gingerbread house that lasts. You’ll have the chance to decorate your miniature house with paint, craft frosting glue, trinkets, and all the candy-colored embellishments your heart desires. Bring your sweet tooth for aesthetics and leave with the cutest holiday centerpiece. YOUR TIC",
       "url": "https://luma.com/xfh8kdkl",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "e/ee/WilliamsburgBK.jpg",
@@ -1517,10 +1269,35 @@
       "why": "How Much Time Do We Have Left? Reading Club: Death & Loss | Seneca’s On the Shortness of Life Sunday, December 13, 2026 | 12:00 PM - 3:00 PM We all know life is short. But what if the problem isn’t that we have too little time—it’s that we waste so much of it? Nearly 2,000 years ago, Seneca argued that we squander our ",
       "url": "https://luma.com/87yj0fe6",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtJK2doGotAc3JrlV",
+      "title": "RSVP | In Residence (Loft 121 x OneOfOne)",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "west-village",
+      "area": null,
+      "coords": [
+        40.732002287329635,
+        -74.0014690671604
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "why": "🎄 A toast to the season. Returning for a holiday edition, In Residence is a collaboration between Loft 121 and OneOfOne, bringing art and collectible design together under one roof. Loft 121 has selected works by emerging and mid-career artists to live alongside OneOfOne’s collection of design objects, in the former W",
+      "url": "https://luma.com/zqyluvnz",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "9/9d/2_Horatio_Street_NYC_Summer_from_the_North.jpg",
       "ik": "c"
     },
     {
@@ -1542,7 +1319,7 @@
       "why": "Santa Hat Princess Cake Workshop 🎅🏼❤️ Join Syfting and Smaka Bakery for an intimate, cozy afternoon of cake decorating as we create our very own Santa Hat Princess Cakes. Channel your best ’90s Ralph Lauren Christmas Plaid and make new friends over a cup of premium organic malcha (Korean matcha) from TEO. 🍵 Your Tic",
       "url": "https://luma.com/gd832ql1",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "1/10/Empire_State_Building_with_1WTC_in_background.png",
@@ -1567,7 +1344,7 @@
       "why": "Talk by Kristoffer Josefsson and Martin Allen (martyall.github.io): Faster by Construction: Automated Implementation and Discovery of ZK Protocols in Lean Formalizing top-level theorems in Lean enables automated discovery of provably correct zero-knowledge implementations that beat paper reference code on performance. ",
       "url": "https://luma.com/9r0ui1p9",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/c4/Greenwich_Village_(27483343909).jpg",
@@ -1592,10 +1369,35 @@
       "why": "A gathering celebrating preservation, communal care, and what it means to “be rooted” through a group meal, pickle making workshop, and writing practices inspired by Giada Scodellaro’s award winning debut novel Ruins, Child. “It is sinking a little, but then everything is going down, so today we tell ourselves it is fi",
       "url": "https://luma.com/520jlwvz",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "0/02/Prospect_Heights,_Brooklyn_(52301271752).jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtk69r72yEDGG0AU2",
+      "title": "Alcove Screening: Vampires, ETC.",
+      "emoji": "🎬",
+      "type": "event",
+      "categories": [
+        "film"
+      ],
+      "zone": "bedford-stuyvesant-west",
+      "area": "Brooklyn Peace Center, 23 Marcus Garvey Blvd, Brooklyn, NY 11206, USA",
+      "coords": [
+        40.6989939,
+        -73.9409577
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "why": "Join us for the last Alcove event of the year. There will be: A snack potluck when doors open at 6:30 Queer horror shorts at 7:30 Live music featuring Fawn Ridge at 8:30 & DJ Keshi at 9:30 A birthday celebration of our very own, Liv! Come bring snacks and drinks and we will provide some as well! Hosted by Alcove Cinema",
+      "url": "https://luma.com/3m9749a4",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "3/34/Bedstuybrownstone1.jpg",
       "ik": "c"
     },
     {
@@ -1617,7 +1419,7 @@
       "why": "Join Counterspell Games at Love & Legends Books, as we get crafty with a selection of fantasy themed activities! Spend a cozy winter evening off your screen and step into a magical fantasy world, as you sip hot apple cider. From painting minis, to collaging, to fantasy map-making, this is your chance for creativity! 🎨",
       "url": "https://luma.com/xsbf77c4",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "0/02/Prospect_Heights,_Brooklyn_(52301271752).jpg",
@@ -1645,7 +1447,7 @@
       "why": "Open Street Partner Event on 34th Avenue in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.7533&mlon=-73.88922#map=18/40.7533/-73.88922",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -1671,7 +1473,7 @@
       "why": "Author Min Jin Lee will be with us in person at Lightning Society on December 14 to celebrate the Amazon Editors’ Best Books of 2026, and every reader goes home with a signed copy of her new book, American Hagwon. Reading Rhythms and Amazon Books are closing out the year with a reading party on Lightning Society’s thir",
       "url": "https://luma.com/reading-kt43",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "quality": 3,
       "uniqueness": 3,
       "i": "3/34/Cast_Iron_Grand_Crosby_jeh_crop.jpg",
@@ -1699,11 +1501,86 @@
       "why": "Farmers Market on Fort Washington Avenue in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.84249&mlon=-73.94215#map=18/40.84249/-73.94215",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "7/73/George_Washington_Bridge,_HAER_NY-129-68.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtYRFv2hzpXTJMvzD",
+      "title": "Designed to Grow: Integrating Farms Into NYC Buildings",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "prospect-heights",
+      "area": "Farm.One, 625 Bergen St, Brooklyn, NY 11238, USA",
+      "coords": [
+        40.679677999999996,
+        -73.9689121
+      ],
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "why": "Designed In, Not Bolted On: Food Production in NYC Buildings An Urban Agriculture Connect evening, presented by Agritecture × Farm.One Tuesday, December 15, 2026 · Farm.One, 625 Bergen Street, Brooklyn · 6pm-9:30pm What happens when a farm is part of the building brief from day one? Rooftop farms, greenhouses and indoo",
+      "url": "https://luma.com/7797gsle",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "0/02/Prospect_Heights,_Brooklyn_(52301271752).jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtIGaTRueBNpTpAUc",
+      "title": "Back of House Ball: Concrete Pour Party",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "soho-little-italy-hudson-square",
+      "area": null,
+      "coords": [
+        40.724260463777355,
+        -74.0042363913611
+      ],
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "why": "Celebrate the end of the year amidst friends, music, drinks, and art. Join Rookie Move and Cassius Castings for the second annual Back-of-House Ball, an experiential holiday party. And what's more experiential than pouring concrete? Tommy Musca (aka Cassius Castings) will lead a live cast and unveiling of his iconic Ro",
+      "url": "https://luma.com/1kc75xpg",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "3/34/Cast_Iron_Grand_Crosby_jeh_crop.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtrnajoGAHV24zQ6l",
+      "title": "M31 Capital x Reign present: Heretical Science Speaker Series (Tim Gallaudet)",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "chinatown-two-bridges",
+      "area": null,
+      "coords": [
+        40.71541555697307,
+        -73.9891041989496
+      ],
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "why": "We’ll begin with an hour of cocktails and conversation, followed by a 45-minute presentation and 15 minutes of Q&A. Afterward, guests are welcome to continue mingling or head upstairs to the bar. The conversation will examine unidentified anomalous phenomena (UAP), with particular attention to reports of objects operat",
+      "url": "https://luma.com/wbt85i83",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
       "ik": "c"
     },
     {
@@ -1725,12 +1602,136 @@
       "why": "Farmers Market on East 125th Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.80483&mlon=-73.9385#map=18/40.80483/-73.9385",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "8/8a/East_Harlem_Skyline_(48200097101).jpg",
       "ik": "c"
+    },
+    {
+      "id": "luma-evtzGsOKjUsJroHk5i",
+      "title": "DIRT-Y DANCING",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "bushwick-west",
+      "area": "Starr Bar, 214 Starr St, Brooklyn, NY 11237, USA",
+      "coords": [
+        40.704985,
+        -73.9229048
+      ],
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "why": "Join us for a party to ring in the end of another year spent turning waste into wonder, pedals into power, and mold into gold! 🖤 Dirt-y Dancing, hosted by BK ROT at Starr Bar, will feature an exclusive in-person raffle, music by DJ pinkting, and activities for you to ground yourselves in a holiday season focused on lo",
+      "url": "https://luma.com/r2xjfw7p",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "f/f9/Knickerbocker_south_of_park.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtWe8UTYzyWgyWFbu",
+      "title": "For The Firsts: Year Two Celebration & Holiday Mixer",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "tribeca-civic-center",
+      "area": "Fabrik NYC, 12-16 Vestry St 4th Floor, New York, NY 10013, USA",
+      "coords": [
+        40.7227318,
+        -74.0072435
+      ],
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "why": "Two years of For The Firsts. Let's celebrate! What started as a way to rethink the way firsts network has grown into a community of professionals, creatives, students, and founders choosing their own paths and finding people to share the journey with. This December, we're bringing everyone together for our 2-Year Celeb",
+      "url": "https://luma.com/sajy3oul",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "8/8d/Tribeca,_New_York_(51521771723).jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtl1EMwdLIZQimiwq",
+      "title": "NYC Design Holiday Happy Hour",
+      "emoji": "🖼️",
+      "type": "event",
+      "categories": [
+        "art"
+      ],
+      "zone": "greenpoint",
+      "area": null,
+      "coords": [
+        40.722444192289096,
+        -73.95262788108518
+      ],
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "why": "For the people who make interesting things in an interesting city. Join NYC’s designers, builders, and creatives for a drink during the holiday season. Catch up with people you know, meet someone you’ve been meaning to, and hear what’s taking shape around the city. Come for a drink, see who’s around, and stay for the c",
+      "url": "https://luma.com/h3t9h5wg",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "9/90/735_Manhattan_Av_Grnpt_jeh.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtl4d76hl7e3yzj7w",
+      "title": "Upscale Game Night by Joust & The Op Games!",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "east-village",
+      "area": null,
+      "coords": [
+        40.72679475866159,
+        -73.98906661526398
+      ],
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "why": "Join us for an evening of playful socialization at a beautiful hotel in the East Village. Expect a lineup of: 🃏 easy-to-learn games (Flip 7, Hues & Cues, Tapple) 🤝 easy to meet people 🍸 easy to sip drinks 🎁 Game giveaways just in time for the holidays, thanks to The Op Games!!! Only the first 50 to arrive will walk",
+      "url": "https://luma.com/vf106hmu",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-11",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "d/d9/East_Village_Second_Avenue.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-912200",
+      "title": "New Years Eve Numeral Delivery 2026",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "midtown-times-square",
+      "area": "Broadway, West 46th Street to West 47th Street",
+      "coords": [
+        40.75944,
+        -73.98514
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-22",
+      "why": "Plaza Partner Event on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.75944&mlon=-73.98514#map=18/40.75944/-73.98514",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-11",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3
     },
     {
       "id": "permits-982170",
@@ -1755,7 +1756,7 @@
       "why": "Open Street Partner Event on Pell Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.71482&mlon=-73.99802#map=18/40.71482/-73.99802",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -1781,7 +1782,7 @@
       "why": "Plaza Partner Event on Underhill Avenue in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.68071&mlon=-73.96467#map=18/40.68071/-73.96467",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -1807,7 +1808,7 @@
       "why": "Plaza Event on East 8th Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.72997&mlon=-73.99093#map=18/40.72997/-73.99093",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
