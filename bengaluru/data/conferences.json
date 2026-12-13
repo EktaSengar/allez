@@ -1,12 +1,33 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "window": {
-    "from": "2026-12-12",
-    "to": "2027-02-10"
+    "from": "2026-12-13",
+    "to": "2027-02-11"
   },
   "source": "confs.tech (MIT) · developers.events (CC BY-NC 4.0)",
   "note": "Tech conferences in this city, from two open lists maintained by volunteers. Facts only: name, dates, city, topic, link — the line under each title is assembled from those, never copied. Kept apart from events-city.json because the licences differ; see DATA-LICENSE.md. Written daily by scripts/conferences.mjs, pruned by scripts/refresh.mjs.",
   "items": [
+    {
+      "id": "conf-fun-ocaml-2026-2026-12-31",
+      "title": "FUN OCaml 2026",
+      "emoji": "💻",
+      "type": "event",
+      "categories": [
+        "tech"
+      ],
+      "zone": null,
+      "approx": "city",
+      "area": "Bangalore",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "why": "A one-day conference in Bangalore. Tickets and programme on its own site.",
+      "url": "https://fun-ocaml.com/",
+      "source": "developers.events — Developers Conferences Agenda (CC BY-NC 4.0)",
+      "lastVerified": "2026-12-13",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
     {
       "id": "conf-fun-ocaml-2027-01-25",
       "title": "FUN OCaml",
@@ -23,7 +44,7 @@
       "why": "A two-day conference on opensource in Bangalore. Tickets and programme on its own site.",
       "url": "https://fun-ocaml.com",
       "source": "confs.tech — tech-conferences/conference-data (MIT)",
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
