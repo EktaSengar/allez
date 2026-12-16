@@ -1,50 +1,15 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "window": {
-    "from": "2026-12-14",
-    "to": "2027-03-14"
+    "from": "2026-12-16",
+    "to": "2027-03-16"
   },
   "source": "Que Faire à Paris · opendata.paris.fr (ODbL) · Luma",
   "note": "Things you take up rather than attend — `mode: \"do\"`. The city feed already carries the repetition in its `occurrences` field and shows it as a date; this reads it as a rhythm, which is the whole point of the file. English lines are assembled from each record's own fields, never translated. Luma covers the tech and AI evenings the city has none of. These are `sourced` records and rank below anything hand-written. The gate lives in scripts/practices.mjs; pruned daily by scripts/refresh.mjs.",
   "items": [
     {
-      "id": "prac-26216",
-      "title": "Stage de calligraphie et de peinture chinoises",
-      "emoji": "🎨",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "art",
-        "learn"
-      ],
-      "zone": 1,
-      "area": "Feibai Institute",
-      "coords": [
-        48.8661979971762,
-        2.33567599315927
-      ],
-      "start": "2027-02-13",
-      "end": "2027-04-18",
-      "days": [
-        0,
-        6
-      ],
-      "times": "Du samedi 10 avril 2027 au dimanche 11 avril 2027 : samedi, dimanche de 10h30 à 16h00 Du samedi 20 février 2027 au dimanche 21 février 2027 ",
-      "why": "Painting workshop · most days, Feb–Apr",
-      "priceNote": "180 euros / 2 jours Matériel compris.",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/stage-ado-adulte-ecrire-l-eternite-initiation-a-la-calligraphie-chinoise-34801",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-30098",
-      "title": "Atelier d'écriture Papillon",
+      "id": "prac-5005",
+      "title": "Atelier d'écriture petits papiers",
       "emoji": "📝",
       "type": "class",
       "mode": "do",
@@ -58,293 +23,20 @@
         48.848590007447,
         2.37546698300889
       ],
-      "start": "2026-09-13",
-      "end": "2027-06-20",
-      "days": [
-        0
-      ],
-      "times": "Le dimanche 28 février 2027 de 15h00 à 18h00 Le dimanche 24 janvier 2027 de 15h00 à 18h00 Le dimanche 23 mai 2027 de 15h00 à 18h00 Le dimanc",
-      "why": "Writing and reading workshop · monthly, Jan–Jun",
-      "priceNote": "32 euros / atelier Forfait 9 ateliers ou plus : 29 euros / a",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/atelier-d-ecriture-papillon-38986",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-91701",
-      "title": "Défiez-vous !",
-      "emoji": "💃",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "dance",
-        "learn"
-      ],
-      "zone": 14,
-      "area": "MPAA/Broussais - Maison des Pratiques Artistiques Amateurs",
-      "coords": [
-        48.827999,
-        2.315748
-      ],
-      "start": "2026-11-21",
-      "end": "2027-04-03",
+      "start": "2026-09-26",
+      "end": "2027-05-01",
       "days": [
         6
       ],
-      "times": "Le samedi 03 avril 2027 de 14h00 à 19h30 Le samedi 27 mars 2027 de 14h00 à 17h00 Le samedi 20 mars 2027 de 14h00 à 17h00",
-      "why": "Dance class · weekly, Mar–Apr",
-      "priceNote": "Gratuit, sur inscription",
+      "times": "Le samedi 09 janvier 2027 de 14h00 à 18h30 Le samedi 06 mars 2027 de 14h00 à 18h30 Le samedi 01 mai 2027 de 14h00 à 18h30",
+      "why": "Writing and reading workshop · 3 dates, Jan–May",
+      "priceNote": "50 euros / atelier ou forfait annuel : 225 euros",
       "labels": [
         "learn"
       ],
-      "url": "https://www.paris.fr/evenements/defiez-vous-123866",
+      "url": "https://www.paris.fr/evenements/atelier-d-ecriture-petits-papiers-11737",
       "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-95921",
-      "title": "Stage vacances Adulte : Ecriture",
-      "emoji": "📝",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "books",
-        "learn"
-      ],
-      "zone": 1,
-      "area": "Centre Paris Anim' Ruth Bader Ginsburg",
-      "coords": [
-        48.862191,
-        2.345248
-      ],
-      "start": "2026-12-21",
-      "end": "2026-12-23",
-      "times": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026 : lundi, mardi, mercredi de 10h30 à 12h00",
-      "why": "Writing and reading workshop · most days, Dec",
-      "priceNote": "Tarif moins de 26 ans : 12,51€ Tarif plus de 26 ans : en fon",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/stage-vacances-adulte-ecriture-128307",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-4175",
-      "title": "Atelier Écriture-Collage",
-      "emoji": "📝",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "books",
-        "learn"
-      ],
-      "zone": 12,
-      "area": "L'Atelier sous les toits",
-      "coords": [
-        48.848590007447,
-        2.37546698300889
-      ],
-      "start": "2026-10-17",
-      "end": "2027-06-05",
-      "days": [
-        6
-      ],
-      "times": "Le samedi 20 février 2027 de 14h00 à 18h30 Le samedi 30 janvier 2027 de 14h00 à 18h30 Le samedi 03 avril 2027 de 14h00 à 18h30 Le samedi 05 ",
-      "why": "Writing and reading workshop · 5 dates, Jan–Jun",
-      "priceNote": "60 € /atelier Forfait 6 ateliers ou plus : 55 € /atelier",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/atelier-ecriture-collage-10912",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-91712",
-      "title": "Danse orientale",
-      "emoji": "💃",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "dance",
-        "learn"
-      ],
-      "zone": 11,
-      "area": "MPAA/Breguet - Maison des Pratiques Artistiques Amateurs",
-      "coords": [
-        48.857604,
-        2.37363
-      ],
-      "start": "2027-01-09",
-      "end": "2027-01-16",
-      "days": [
-        6
-      ],
-      "times": "Le samedi 09 janvier 2027 de 14h00 à 17h00 Le samedi 16 janvier 2027 de 14h00 à 17h00",
-      "why": "Dance class · weekly, Jan",
-      "priceNote": "Tarif plein : 20€ - Tarif réduit : 10€",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/danse-orientale-123877",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-95142",
-      "title": "Atelier art thérapie - Se découvrir et s'exprimer - Explorer son monde intérieur",
-      "emoji": "🖼️",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "art",
-        "learn"
-      ],
-      "zone": 11,
-      "area": "Maison de la Vie Associative et Citoyenne du 11e arrondissement",
-      "coords": [
-        48.861266,
-        2.378502
-      ],
-      "start": "2027-01-09",
-      "end": "2027-03-20",
-      "days": [
-        6
-      ],
-      "times": "Le samedi 20 mars 2027 de 10h00 à 12h00 Le samedi 27 février 2027 de 10h00 à 12h00 Le samedi 09 janvier 2027 de 10h00 à 12h00",
-      "why": "Art workshop · 3 dates, Jan–Mar",
-      "price": 0,
-      "priceNote": "Free",
-      "labels": [
-        "free",
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/atelier-art-therapie-se-decouvrir-et-s-exprimer-explorer-son-monde-interieur-127509",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-6946",
-      "title": "Café BD",
-      "emoji": "📚",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "books",
-        "learn"
-      ],
-      "zone": 1,
-      "area": "Médiathèque de la Canopée",
-      "coords": [
-        48.862399,
-        2.346853
-      ],
-      "start": "2027-01-30",
-      "end": "2027-06-26",
-      "days": [
-        6
-      ],
-      "times": "Le samedi 26 juin 2027 de 11h30 à 13h00 Le samedi 29 mai 2027 de 11h30 à 13h00 Le samedi 20 mars 2027 de 11h30 à 13h00 Le samedi 27 février ",
-      "why": "Comics workshop · monthly, Jan–Jun",
-      "price": 0,
-      "priceNote": "Free",
-      "labels": [
-        "free",
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/cafe-bd-13581",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-91152",
-      "title": "Cours de danse de bal — Paris 10e — 1er cours offert",
-      "emoji": "💃",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "dance",
-        "learn"
-      ],
-      "zone": 10,
-      "area": "Ecole du Bal - Studio Rail",
-      "coords": [
-        48.8799869822711,
-        2.36212902812386
-      ],
-      "start": "2026-09-10",
-      "end": "2027-06-24",
-      "days": [
-        4
-      ],
-      "times": "Du jeudi 10 septembre 2026 au jeudi 24 juin 2027 : jeudi de 17h30 à 19h00",
-      "why": "Dance class · weekly, Sep–Jun",
-      "priceNote": "Pas de réservation, vous venez quand vous voulez",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/cours-de-danses-de-bal-avec-paribal-123245",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-92540",
-      "title": "Stage d'oenologie",
-      "emoji": "🍽️",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "food",
-        "learn"
-      ],
-      "zone": 14,
-      "area": "Centre Paris Anim' Marc Sangnier",
-      "coords": [
-        48.825786,
-        2.307201
-      ],
-      "start": "2026-11-10",
-      "end": "2027-06-29",
-      "days": [
-        2
-      ],
-      "times": "Le mardi 29 juin 2027 de 19h30 à 21h30 Le mardi 01 juin 2027 de 19h30 à 21h30 Le mardi 18 mai 2027 de 19h30 à 21h30 Le mardi 30 mars 2027 de",
-      "why": "Cooking workshop · monthly, Jan–Jun",
-      "priceNote": "Selon QF&nbsp; + 108€ de participation aux frais",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/stage-d-oenologie-124777",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -378,7 +70,7 @@
       ],
       "url": "https://www.paris.fr/evenements/dansez-ateliers-avec-nuria-rovira-salat-126833",
       "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -412,7 +104,7 @@
       ],
       "url": "https://www.paris.fr/evenements/formation-lecture-a-voix-haute-128646",
       "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -448,7 +140,180 @@
       ],
       "url": "https://www.paris.fr/evenements/ateliers-de-conversation-en-francais-en-partenariat-avec-les-cours-d-adultes-de-paris-101305",
       "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-95142",
+      "title": "Atelier art thérapie - Se découvrir et s'exprimer - Explorer son monde intérieur",
+      "emoji": "🖼️",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "art",
+        "learn"
+      ],
+      "zone": 11,
+      "area": "Maison de la Vie Associative et Citoyenne du 11e arrondissement",
+      "coords": [
+        48.861266,
+        2.378502
+      ],
+      "start": "2027-01-09",
+      "end": "2027-03-20",
+      "days": [
+        6
+      ],
+      "times": "Le samedi 20 mars 2027 de 10h00 à 12h00 Le samedi 27 février 2027 de 10h00 à 12h00 Le samedi 09 janvier 2027 de 10h00 à 12h00",
+      "why": "Art workshop · 3 dates, Jan–Mar",
+      "price": 0,
+      "priceNote": "Free",
+      "labels": [
+        "free",
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/atelier-art-therapie-se-decouvrir-et-s-exprimer-explorer-son-monde-interieur-127509",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-6946",
+      "title": "Café BD",
+      "emoji": "📚",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "books",
+        "learn"
+      ],
+      "zone": 1,
+      "area": "Médiathèque de la Canopée",
+      "coords": [
+        48.862399,
+        2.346853
+      ],
+      "start": "2027-01-30",
+      "end": "2027-06-26",
+      "days": [
+        6
+      ],
+      "times": "Le samedi 26 juin 2027 de 11h30 à 13h00 Le samedi 29 mai 2027 de 11h30 à 13h00 Le samedi 20 mars 2027 de 11h30 à 13h00 Le samedi 27 février ",
+      "why": "Comics workshop · monthly, Jan–Jun",
+      "price": 0,
+      "priceNote": "Free",
+      "labels": [
+        "free",
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/cafe-bd-13581",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-95325",
+      "title": "Rencontre des bédéistes anonymes avec Phantomime",
+      "emoji": "📚",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "books",
+        "learn"
+      ],
+      "zone": 1,
+      "area": "BAR LE PERE TRANQUILLE",
+      "coords": [
+        48.8621226996649,
+        2.34847515821457
+      ],
+      "start": "2026-11-18",
+      "end": "2027-04-21",
+      "days": [
+        3
+      ],
+      "times": "Le mercredi 21 avril 2027 de 19h00 à 21h00 Le mercredi 17 mars 2027 de 19h00 à 21h00 Le mercredi 17 février 2027 de 19h00 à 21h00 Le mercred",
+      "why": "Comics workshop · 5 dates, Dec–Apr",
+      "price": 0,
+      "priceNote": "Free",
+      "labels": [
+        "free",
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/rencontre-des-bedeistes-anonymes-avec-studio-phantomime-127695",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-88342",
+      "title": "Ateliers cirque aérien adultes",
+      "emoji": "🎪",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "circus",
+        "learn"
+      ],
+      "zone": 13,
+      "area": "RueWATT",
+      "coords": [
+        48.827530014714,
+        2.38098001218447
+      ],
+      "start": "2026-10-03",
+      "end": "2027-07-03",
+      "days": [
+        6
+      ],
+      "times": "Le samedi 03 juillet 2027 de 15h00 à 17h00 Le samedi 19 juin 2027 de 15h00 à 17h00 Le samedi 22 mai 2027 de 15h00 à 17h00 Le samedi 24 avril",
+      "why": "Circus class · monthly, Jan–Jul",
+      "priceNote": "• 1 atelier : 28 euros • Pass 3 séances : 70&nbsp;euros.",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/ateliers-cirque-aerien-adultes-115192",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-95921",
+      "title": "Stage vacances Adulte : Ecriture",
+      "emoji": "📝",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "books",
+        "learn"
+      ],
+      "zone": 1,
+      "area": "Centre Paris Anim' Ruth Bader Ginsburg",
+      "coords": [
+        48.862191,
+        2.345248
+      ],
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "times": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026 : lundi, mardi, mercredi de 10h30 à 12h00",
+      "why": "Writing and reading workshop · most days, Dec",
+      "priceNote": "Tarif moins de 26 ans : 12,51€ Tarif plus de 26 ans : en fon",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/stage-vacances-adulte-ecriture-128307",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -483,7 +348,178 @@
       ],
       "url": "https://www.paris.fr/evenements/stage-de-clown-a-partir-de-15-ans-128887",
       "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-91701",
+      "title": "Défiez-vous !",
+      "emoji": "💃",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "dance",
+        "learn"
+      ],
+      "zone": 14,
+      "area": "MPAA/Broussais - Maison des Pratiques Artistiques Amateurs",
+      "coords": [
+        48.827999,
+        2.315748
+      ],
+      "start": "2026-11-21",
+      "end": "2027-04-03",
+      "days": [
+        6
+      ],
+      "times": "Le samedi 03 avril 2027 de 14h00 à 19h30 Le samedi 27 mars 2027 de 14h00 à 17h00 Le samedi 20 mars 2027 de 14h00 à 17h00",
+      "why": "Dance class · weekly, Mar–Apr",
+      "priceNote": "Gratuit, sur inscription",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/defiez-vous-123866",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-91152",
+      "title": "Cours de danse de bal — Paris 10e — 1er cours offert",
+      "emoji": "💃",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "dance",
+        "learn"
+      ],
+      "zone": 10,
+      "area": "Ecole du Bal - Studio Rail",
+      "coords": [
+        48.8799869822711,
+        2.36212902812386
+      ],
+      "start": "2026-09-10",
+      "end": "2027-06-24",
+      "days": [
+        4
+      ],
+      "times": "Du jeudi 10 septembre 2026 au jeudi 24 juin 2027 : jeudi de 17h30 à 19h00",
+      "why": "Dance class · weekly, Sep–Jun",
+      "priceNote": "Pas de réservation, vous venez quand vous voulez",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/cours-de-danses-de-bal-avec-paribal-123245",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-4175",
+      "title": "Atelier Écriture-Collage",
+      "emoji": "📝",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "books",
+        "learn"
+      ],
+      "zone": 12,
+      "area": "L'Atelier sous les toits",
+      "coords": [
+        48.848590007447,
+        2.37546698300889
+      ],
+      "start": "2026-10-17",
+      "end": "2027-06-05",
+      "days": [
+        6
+      ],
+      "times": "Le samedi 20 février 2027 de 14h00 à 18h30 Le samedi 30 janvier 2027 de 14h00 à 18h30 Le samedi 03 avril 2027 de 14h00 à 18h30 Le samedi 05 ",
+      "why": "Writing and reading workshop · 5 dates, Jan–Jun",
+      "priceNote": "60 € /atelier Forfait 6 ateliers ou plus : 55 € /atelier",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/atelier-ecriture-collage-10912",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-26216",
+      "title": "Stage de calligraphie et de peinture chinoises",
+      "emoji": "🎨",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "art",
+        "learn"
+      ],
+      "zone": 1,
+      "area": "Feibai Institute",
+      "coords": [
+        48.8661979971762,
+        2.33567599315927
+      ],
+      "start": "2027-02-13",
+      "end": "2027-04-18",
+      "days": [
+        0,
+        6
+      ],
+      "times": "Du samedi 10 avril 2027 au dimanche 11 avril 2027 : samedi, dimanche de 10h30 à 16h00 Du samedi 20 février 2027 au dimanche 21 février 2027 ",
+      "why": "Painting workshop · most days, Feb–Apr",
+      "priceNote": "180 euros / 2 jours Matériel compris.",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/stage-ado-adulte-ecrire-l-eternite-initiation-a-la-calligraphie-chinoise-34801",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-91712",
+      "title": "Danse orientale",
+      "emoji": "💃",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "dance",
+        "learn"
+      ],
+      "zone": 11,
+      "area": "MPAA/Breguet - Maison des Pratiques Artistiques Amateurs",
+      "coords": [
+        48.857604,
+        2.37363
+      ],
+      "start": "2027-01-09",
+      "end": "2027-01-16",
+      "days": [
+        6
+      ],
+      "times": "Le samedi 09 janvier 2027 de 14h00 à 17h00 Le samedi 16 janvier 2027 de 14h00 à 17h00",
+      "why": "Dance class · weekly, Jan",
+      "priceNote": "Tarif plein : 20€ - Tarif réduit : 10€",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/danse-orientale-123877",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -517,7 +553,72 @@
       ],
       "url": "https://www.paris.fr/evenements/brunch-creatif-112067",
       "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-86996",
+      "title": "Ateliers d'écriture à Paris « Écrire en liberté »",
+      "emoji": "📝",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "books",
+        "learn"
+      ],
+      "zone": 20,
+      "area": "Couleurs Brazil",
+      "coords": [
+        48.8728000032123,
+        2.39984097070985
+      ],
+      "start": "2026-10-02",
+      "end": "2027-06-06",
+      "times": "Du dimanche 04 octobre 2026 au dimanche 06 juin 2027 : dimanche de 10h00 à 12h30 Du dimanche 04 octobre 2026 au dimanche 06 juin 2027 : dima",
+      "why": "Writing and reading workshop · most days, Oct–Jun",
+      "priceNote": "390 euros / Cycle annuel (un atelier de 3 heures mensuel).",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/ateliers-d-ecriture-a-paris-ecrire-en-liberte-113600",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "prac-92540",
+      "title": "Stage d'oenologie",
+      "emoji": "🍽️",
+      "type": "class",
+      "mode": "do",
+      "categories": [
+        "food",
+        "learn"
+      ],
+      "zone": 14,
+      "area": "Centre Paris Anim' Marc Sangnier",
+      "coords": [
+        48.825786,
+        2.307201
+      ],
+      "start": "2026-11-10",
+      "end": "2027-06-29",
+      "days": [
+        2
+      ],
+      "times": "Le mardi 29 juin 2027 de 19h30 à 21h30 Le mardi 01 juin 2027 de 19h30 à 21h30 Le mardi 18 mai 2027 de 19h30 à 21h30 Le mardi 30 mars 2027 de",
+      "why": "Cooking workshop · monthly, Jan–Jun",
+      "priceNote": "Selon QF&nbsp; + 108€ de participation aux frais",
+      "labels": [
+        "learn"
+      ],
+      "url": "https://www.paris.fr/evenements/stage-d-oenologie-124777",
+      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
@@ -553,134 +654,33 @@
       ],
       "url": "https://www.paris.fr/evenements/club-de-lecture-en-francais-langue-etrangere-126799",
       "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "quality": 3,
       "uniqueness": 3
     },
     {
-      "id": "prac-86996",
-      "title": "Ateliers d'écriture à Paris « Écrire en liberté »",
-      "emoji": "📝",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "books",
-        "learn"
-      ],
-      "zone": 20,
-      "area": "Couleurs Brazil",
-      "coords": [
-        48.8728000032123,
-        2.39984097070985
-      ],
-      "start": "2026-10-02",
-      "end": "2027-06-06",
-      "times": "Du dimanche 04 octobre 2026 au dimanche 06 juin 2027 : dimanche de 10h00 à 12h30 Du dimanche 04 octobre 2026 au dimanche 06 juin 2027 : dima",
-      "why": "Writing and reading workshop · most days, Oct–Jun",
-      "priceNote": "390 euros / Cycle annuel (un atelier de 3 heures mensuel).",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/ateliers-d-ecriture-a-paris-ecrire-en-liberte-113600",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-88342",
-      "title": "Ateliers cirque aérien adultes",
-      "emoji": "🎪",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "circus",
-        "learn"
-      ],
-      "zone": 13,
-      "area": "RueWATT",
-      "coords": [
-        48.827530014714,
-        2.38098001218447
-      ],
-      "start": "2026-10-03",
-      "end": "2027-07-03",
-      "days": [
-        6
-      ],
-      "times": "Le samedi 03 juillet 2027 de 15h00 à 17h00 Le samedi 19 juin 2027 de 15h00 à 17h00 Le samedi 22 mai 2027 de 15h00 à 17h00 Le samedi 24 avril",
-      "why": "Circus class · monthly, Jan–Jul",
-      "priceNote": "• 1 atelier : 28 euros • Pass 3 séances : 70&nbsp;euros.",
-      "labels": [
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/ateliers-cirque-aerien-adultes-115192",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "prac-95325",
-      "title": "RENCONTRE DES BEDEISTES ANONYMES AVEC STUDIO PHANTOMIME",
-      "emoji": "📚",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "books",
-        "learn"
-      ],
-      "zone": 20,
-      "area": "BAR LE LOU PASCALOU",
-      "coords": [
-        48.8674539834575,
-        2.39001100994182
-      ],
-      "start": "2026-11-18",
-      "end": "2027-04-21",
-      "days": [
-        3
-      ],
-      "times": "Le mercredi 21 avril 2027 de 19h00 à 21h00 Le mercredi 17 mars 2027 de 19h00 à 21h00 Le mercredi 17 février 2027 de 19h00 à 21h00 Le mercred",
-      "why": "Comics workshop · 5 dates, Dec–Apr",
-      "price": 0,
-      "priceNote": "Free",
-      "labels": [
-        "free",
-        "learn"
-      ],
-      "url": "https://www.paris.fr/evenements/rencontre-des-bedeistes-anonymes-avec-studio-phantomime-127695",
-      "source": "Que Faire à Paris — opendata.paris.fr · ODbL",
-      "lastVerified": "2026-12-14",
-      "indoor": true,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "luma-evtZFnpSvyTLhilzIJ",
-      "title": "Exposer son application aux agents IA avec MCP : panorama des solutions",
-      "emoji": "🤖",
+      "id": "luma-evtFSfjoEn8tYKXovw",
+      "title": "Talk Sorare",
+      "emoji": "💻",
       "type": "event",
       "mode": "do",
       "categories": [
         "tech",
         "learn"
       ],
-      "zone": 13,
-      "area": "STATION F, 5 Parv. Alan Turing, 75013 Paris, France",
+      "zone": 17,
+      "area": "Noc 42 Bess, 89 Bd Bessières, 75017 Paris, France",
       "coords": [
-        48.8333617,
-        2.3717786
+        48.8961827,
+        2.3191764000000004
       ],
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "why": "Vos utilisateurs ne passeront bientôt plus par votre interface : leurs agents IA le feront à leur place. Votre application est-elle prête ? Le Model Context Protocol (MCP) est devenu le standard pour connecter des applications à Claude, ChatGPT, Cursor et aux autres agents. Mais entre coder un serveur MCP à la main ave",
-      "url": "https://luma.com/84juxj4i",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "why": "🃏 42Blockchain x Sorare ⚽ 42Blockchain ramène Sorare à l'école ! On continue à explorer l'écosystème Web3. Après la cybersécurité avec Ledger, l'écosystème Bittensor et les ateliers dApp avec ICP France, on accueille cette fois Sorare à 42 ! Sorare, c'est une startup française lancée en 2019 qui a mis le fantasy footb",
+      "url": "https://luma.com/8jwk0k8z",
       "source": "Luma — What‘s Happening in Paris",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "labels": [
         "learn",
@@ -710,7 +710,7 @@
       "why": "Before we all break for the holidays, let's look back on 2026 together, no filter. Rewind 2026 is the afterwork where everyone shares their year as it really was: the wins, the fails and the lessons. No pitch, no LinkedIn mode, just founders who build, sharing with each other. What's happening 🧱 7:00pm · Welcome and w",
       "url": "https://luma.com/yctpaxpe",
       "source": "Luma — What‘s Happening in Paris",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "labels": [
         "learn",
@@ -740,7 +740,37 @@
       "why": "I told all tech bros I'd steal their best engineers. Here is how. On December 19th, 80 builders, in teams of two, spend one day on a real company and its real data, audited and anonymized by us. With one goal, making this company AI-native. They pitch their solutions to a jury of CEOs from companies that raised million",
       "url": "https://luma.com/2iwa7ioo",
       "source": "Luma — What‘s Happening in Paris",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "labels": [
+        "learn",
+        "afterwork"
+      ],
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "luma-evtXAAQitPyHVpQMUV",
+      "title": "Paris | Claude Meetup",
+      "emoji": "💻",
+      "type": "event",
+      "mode": "do",
+      "categories": [
+        "tech",
+        "learn"
+      ],
+      "zone": 13,
+      "area": null,
+      "coords": [
+        48.83548587501095,
+        2.3705344390468346
+      ],
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "why": "On termine 2026 en douceur et on prépare 2027 avec intention 💫 Viens passer un moment chill et inspirant pour faire le bilan de ton année et créer ton vision board 2027 avec Claude, sous forme de fond d'écran pour ton téléphone ou ton ordinateur 📱 💻 Tu lui racontes ce que tu veux vivre, accomplir et ressentir en 202",
+      "url": "https://luma.com/claude-3ard",
+      "source": "Luma — What‘s Happening in Paris",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "labels": [
         "learn",
@@ -770,7 +800,37 @@
       "why": "After a fully booked first edition in Stockholm, World Models Europe is bringing the community to Paris 🇫🇷 World models are one of the most debated ideas in AI right now. Are they the path to AGI, or a detour? Paris is at the center of that conversation. Come spend an evening with people who build, research and inves",
       "url": "https://luma.com/hckpmckj",
       "source": "Luma — What‘s Happening in Paris",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "labels": [
+        "learn",
+        "afterwork"
+      ],
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "luma-evtEh5hy1e8ABxDruZ",
+      "title": "Inclusive Hour SISTA x XAnge",
+      "emoji": "💻",
+      "type": "event",
+      "mode": "do",
+      "categories": [
+        "tech",
+        "learn"
+      ],
+      "zone": 2,
+      "area": "5 Rue Feydeau, 75002 Paris, France",
+      "coords": [
+        48.870062399999995,
+        2.3419391
+      ],
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "why": "Lever des fonds en 2027 : quelles perspectives et quelles stratégies pour les startups ? Entre incertitudes économiques, échéances électorales françaises et transformation des modèles économiques sous l’effet de l’intelligence artificielle, 2027 s’annonce comme une année charnière pour l’écosystème du capital-risque. C",
+      "url": "https://luma.com/qcerfq0h",
+      "source": "Luma — What‘s Happening in Paris",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "labels": [
         "learn",
@@ -800,7 +860,37 @@
       "why": "Rebrand, Reposition & Refinance with AI 2-day strategy sprint. One brand. One jury. Co-organized by Sciences Po, Prometheus, HEC IA, ESCP IA, INSEAD Finance Group and Grand Paris Mosaïque, this event brings together students from Sciences Po, HEC, ESCP, EDHEC, ESSEC, INSEAD and more+ to lead the full rebranding of a br",
       "url": "https://luma.com/er4gz5q5",
       "source": "Luma — What‘s Happening in Paris",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
+      "indoor": true,
+      "labels": [
+        "learn",
+        "afterwork"
+      ],
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "luma-evt7DGrSAIWA4b42zm",
+      "title": "Google CTO Breakfast: Next-Gen Agentic Coding with Antigravity & Gemini 4",
+      "emoji": "💻",
+      "type": "event",
+      "mode": "do",
+      "categories": [
+        "tech",
+        "learn"
+      ],
+      "zone": 13,
+      "area": "STATION F, 5 Parv. Alan Turing, 75013 Paris, France",
+      "coords": [
+        48.8333617,
+        2.3717786
+      ],
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "why": "antigravity.google is Google’s agent-first development platform (App, CLI, IDE & SDK) built to go far beyond autocomplete, or terminal only agents. Unlike standard AI coding tools, Antigravity combine multi-agent Swarms (parallel sub-agents that plan, build, and verify across your entire codebase) with Gemini 4 Neon an",
+      "url": "https://luma.com/64svnva7",
+      "source": "Luma — What‘s Happening in Paris",
+      "lastVerified": "2026-12-16",
       "indoor": true,
       "labels": [
         "learn",
