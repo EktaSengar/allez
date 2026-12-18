@@ -1,5 +1,5 @@
 {
-  "generated": "2026-08-15",
+  "generated": "2026-12-18",
   "note": "Food as missions rather than listings. Each mission is a small assignment with candidates, what to order, and where to go afterwards. Moods map to missions in js/app.js.",
   "items": [
     {
@@ -204,29 +204,28 @@
         "walk"
       ],
       "zone": 11,
-      "area": "Three cafés, one neighbourhood, two hours",
+      "area": "Three stops, one neighbourhood, two hours",
       "price": 18,
       "priceNote": "~€18 for two, all in",
       "durationMin": 120,
       "minutesFromHome": 12,
-      "brief": "Three stops, in order, no more than one drink each. Specialty first while your palate is clean, food in the middle, beautiful last.",
+      "brief": "Three stops, in order, no more than one drink each. Pastry first, specialty coffee in the middle, Boot Café last because it's the prettiest.",
       "test": "Order the same thing at each — a flat white or a filter — so you are comparing the roast rather than the barista's latte art.",
       "candidates": [
-        {
-          "emoji": "☕",
-          "name": "Café Oberkampf",
-          "id": "cafe-oberkampf",
-          "order": "Filter coffee and the shakshuka if you are hungry",
-          "note": "Start here. Small, sunny, vegetarian-friendly.",
-          "walk": "first stop"
-        },
         {
           "emoji": "🥐",
           "name": "Boulangerie Utopie",
           "id": "boulangerie-utopie",
           "order": "Whatever is seasonal and strange",
-          "note": "The pastry stop, three minutes away.",
-          "walk": "5 min on"
+          "note": "Start here: the pastry stop.",
+          "walk": "first stop"
+        },
+        {
+          "emoji": "☕",
+          "name": "Dreamin' Man",
+          "order": "A filter of whatever they roasted this week",
+          "note": "The specialty stop, 140 rue Amelot. Small, closed Sundays.",
+          "walk": "6 min on"
         },
         {
           "emoji": "🚪",
@@ -234,7 +233,7 @@
           "id": "boot-cafe",
           "order": "Espresso, standing up",
           "note": "A former cobbler's the size of a shed. Three seats.",
-          "walk": "12 min into the Marais"
+          "walk": "last stop"
         }
       ],
       "then": [
@@ -266,8 +265,8 @@
       ],
       "uniqueness": 4,
       "quality": 5,
-      "url": "https://www.cafeoberkampf.com/",
-      "lastVerified": "2026-08-15",
+      "url": "https://lefooding.com/en/restaurants/dreamin-man-roastery",
+      "lastVerified": "2026-12-18",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Caf%C3%A9_de_Flore.jpg/500px-Caf%C3%A9_de_Flore.jpg",
       "imageSubject": "Café (établissement)",
       "imageKind": "context",
@@ -356,7 +355,7 @@
       ],
       "uniqueness": 5,
       "quality": 5,
-      "url": "https://www.paris.fr/lieux/marche-couvert-saint-quentin-5490",
+      "url": "https://www.paris.fr/lieux/marche-couvert-saint-quentin-5474",
       "lastVerified": "2026-08-15",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg/500px-Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg",
       "imageSubject": "Fromage",
@@ -366,7 +365,8 @@
         48.876,
         2.3595
       ],
-      "coordsFrom": "arr-centroid"
+      "coordsFrom": "arr-centroid",
+      "linkChecked": "2026-12-18"
     },
     {
       "id": "mission-unknown-bread",
@@ -481,20 +481,12 @@
       "test": "Do it in order and do not skip the cheese shop because you are full. That is the point of the walking between.",
       "candidates": [
         {
-          "emoji": "☕",
-          "name": "Café Oberkampf",
-          "id": "cafe-oberkampf",
-          "order": "Shakshuka and a filter",
-          "note": "09:30. Get there before the queue.",
-          "walk": "start"
-        },
-        {
           "emoji": "🥖",
           "name": "Boulangerie Utopie",
           "id": "boulangerie-utopie",
           "order": "Something you cannot identify",
-          "note": "11:00.",
-          "walk": "5 min"
+          "note": "09:30. Start with pastry, since Café Oberkampf has closed.",
+          "walk": "start"
         },
         {
           "emoji": "🧀",
@@ -544,7 +536,7 @@
       "uniqueness": 5,
       "quality": 5,
       "url": "https://www.paris.fr/",
-      "lastVerified": "2026-08-15",
+      "lastVerified": "2026-12-18",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Paris_-_Rue_Oberkampf_-_panoramio_%2836%29.jpg/500px-Paris_-_Rue_Oberkampf_-_panoramio_%2836%29.jpg",
       "imageSubject": "Rue Oberkampf",
       "imageKind": "context",
@@ -660,6 +652,155 @@
         2.3595
       ],
       "coordsFrom": "arr-centroid"
+    },
+    {
+      "type": "mission",
+      "indoor": true,
+      "weatherSensitive": false,
+      "lastVerified": "2026-12-18",
+      "coordsFrom": "hand-placed at the venue",
+      "id": "mission-bouillon",
+      "title": "The Bouillon Test",
+      "emoji": "🍲",
+      "categories": [
+        "food",
+        "mission",
+        "french",
+        "cheap"
+      ],
+      "moods": [
+        "french",
+        "cheap"
+      ],
+      "zone": 10,
+      "area": "Bouillon Julien, 16 rue du Faubourg Saint-Denis",
+      "coords": [
+        48.8711,
+        2.3534
+      ],
+      "price": 40,
+      "priceNote": "~€35–45 for two, wine included",
+      "durationMin": 75,
+      "minutesFromHome": 8,
+      "brief": "Eat a three-course French lunch for under €20 in a room built for the Belle Époque. Bouillons were 19th-century workers' canteens; the new ones copy the old ones' prices and mirrors.",
+      "test": "Order the same thing in each — oeuf mayonnaise, then a sausage-and-purée or bourguignon — and compare. The cheaper the dish, the more the kitchen is showing you.",
+      "candidates": [
+        {
+          "emoji": "🪞",
+          "name": "Bouillon Julien",
+          "order": "Oeuf mayo, then the bourguignon",
+          "note": "The closest and the most beautiful: Art Nouveau panels and a ceiling to stare at. Noon–3pm, 6.30pm–midnight.",
+          "walk": "start"
+        },
+        {
+          "emoji": "🍷",
+          "name": "Bouillon Chartier, Grands Boulevards",
+          "order": "Céleri rémoulade, then the steak frites",
+          "note": "The 1896 original. No booking and service runs all day from 11.30am to midnight, so come at 3pm to skip the queue.",
+          "walk": "15 min on"
+        },
+        {
+          "emoji": "🔴",
+          "name": "Bouillon Pigalle",
+          "order": "Saucisse purée and a pichet",
+          "note": "The 2017 revival that started the new wave. Continuous service, noon to midnight.",
+          "walk": "another day"
+        }
+      ],
+      "then": [
+        {
+          "emoji": "🎭",
+          "text": "A walk up the passages couverts, the 19th-century arcades around the Grands Boulevards",
+          "id": "passages-couverts"
+        }
+      ],
+      "why": "The cheapest good French meal in the city, and the one with the best room. Bouillon Julien is five minutes from the canal, and its waiters still wear the long aprons.",
+      "goodFor": [
+        "food",
+        "friends",
+        "family",
+        "rainy",
+        "cheap"
+      ],
+      "labels": [
+        "foodmission",
+        "cheap"
+      ],
+      "uniqueness": 4,
+      "quality": 4,
+      "url": "https://www.yonder.fr/les-tops/restaurants/meilleurs-bouillons-paris",
+      "source": "Yonder (Oct 2026) · Paris je t'aime"
+    },
+    {
+      "type": "mission",
+      "indoor": true,
+      "weatherSensitive": false,
+      "lastVerified": "2026-12-18",
+      "coordsFrom": "hand-placed at the venue",
+      "id": "mission-belleville-dumplings",
+      "title": "Dumplings in Belleville",
+      "emoji": "🥟",
+      "categories": [
+        "food",
+        "mission",
+        "chinese",
+        "cheap"
+      ],
+      "moods": [
+        "international",
+        "cheap",
+        "walk"
+      ],
+      "zone": 19,
+      "area": "Belleville, where the 10th, 11th, 19th and 20th meet",
+      "coords": [
+        48.8721,
+        2.377
+      ],
+      "price": 20,
+      "priceNote": "~€15–20 for two",
+      "durationMin": 60,
+      "minutesFromHome": 10,
+      "brief": "Belleville is the other Chinatown, older and more northern than the 13th. Go for jiaozi: boiled Northeastern dumplings, sold by the ten, best eaten with black vinegar and chilli oil.",
+      "test": "Get ten boiled and ten fried of the same filling (pork and cabbage is the benchmark), then decide which you'd come back for.",
+      "candidates": [
+        {
+          "emoji": "🥟",
+          "name": "Ravioli Chinois Nord-Est",
+          "order": "Ten boiled pork-and-cabbage, ten fried",
+          "note": "Ten seats on a side street in the 10th. Takeaway by the hundred if you have a freezer.",
+          "walk": "start"
+        },
+        {
+          "emoji": "🍜",
+          "name": "Mian Guan",
+          "order": "Jiaozi and the aubergine with minced meat",
+          "note": "Hand-pulled noodles too. A good second stop if you're still hungry.",
+          "walk": "5 min on"
+        }
+      ],
+      "then": [
+        {
+          "emoji": "🌅",
+          "text": "Walk up to the Parc de Belleville terrace for the view over Paris"
+        }
+      ],
+      "why": "Twenty minutes and twenty euros for one of the best lunches in the east of the city. Prices quoted online vary, so bring cash and expect to queue on weekends.",
+      "goodFor": [
+        "food",
+        "friends",
+        "cheap",
+        "solo"
+      ],
+      "labels": [
+        "foodmission",
+        "cheap",
+        "hiddengem"
+      ],
+      "uniqueness": 4,
+      "quality": 4,
+      "url": "https://www.timeout.com/paris/en/restaurants/ravioli-chinois-nord-est",
+      "source": "Time Out · Le Bonbon"
     }
   ]
 }

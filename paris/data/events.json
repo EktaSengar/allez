@@ -2,7 +2,7 @@
   "generated": "2026-12-18",
   "window": {
     "from": "2026-08-13",
-    "to": "2027-02-05"
+    "to": "2027-07-25"
   },
   "note": "Time-sensitive entries. Anything past its `end` date is pruned automatically by scripts/refresh.mjs. Verify prices and times at the official URL before travelling.",
   "items": [
@@ -391,7 +391,6 @@
     {
       "id": "haussmann-christmas-windows-2026",
       "festival": "christmas",
-      "provisional": true,
       "title": "Christmas windows — Galeries Lafayette and Printemps",
       "emoji": "🪟",
       "categories": [
@@ -415,7 +414,7 @@
       "zone": 9,
       "area": "Boulevard Haussmann, 9e",
       "start": "2026-11-14",
-      "end": "2026-12-31",
+      "end": "2027-01-05",
       "durationMin": 60,
       "priceNote": "Free",
       "priceLevel": 0,
@@ -425,14 +424,15 @@
       "labels": [],
       "why": "The two department stores compete with animated windows along the boulevard, and Galeries Lafayette hangs a giant tree under its dome. Go on a weekday evening: weekends in December are elbow to elbow. The free rooftop at Galeries Lafayette looks over the lights.",
       "source": "Galeries Lafayette · Printemps",
-      "url": "https://haussmann.galerieslafayette.com/",
+      "url": "https://www.galerieslafayette.com/m/magasin-haussmann/experiences/les-vitrines",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Facade_printemps.JPG/500px-Facade_printemps.JPG",
       "imageSubject": "Printemps Haussmann",
       "imageKind": "subject",
       "type": "event",
       "provenance": "editorial",
-      "lastVerified": "2026-10-12",
-      "imageCredit": "Wikimedia Commons"
+      "lastVerified": "2026-12-18",
+      "imageCredit": "Wikimedia Commons",
+      "times": "Printemps windows to 3 January (\"Un Noël bien tricoté\"); Galeries Lafayette windows by Castelbajac to 5 January, rink to 3 January"
     },
     {
       "id": "nye-champs-elysees-2026",
@@ -1079,6 +1079,296 @@
       "why": "A free neighbourhood karaoke night in a community centre near Canal Saint-Martin, mostly French songs and no judgement. It's an easy way to meet the 10th outside a bar.",
       "source": "CRL10 (crl10.net)",
       "url": "https://www.crl10.net/index.php/nos-evenements-actuels-et-a-venir/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "viktor-rolf-mad-2027",
+      "title": "Le monde de Viktor&Rolf at the Musée des Arts décoratifs",
+      "emoji": "👗",
+      "categories": [
+        "exhibition",
+        "fashion",
+        "design"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "solo",
+        "couple",
+        "rainy"
+      ],
+      "coords": [
+        48.8631,
+        2.3334
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 1,
+      "area": "Musée des Arts décoratifs, 107 rue de Rivoli (M1 Palais Royal)",
+      "start": "2027-01-28",
+      "end": "2027-07-04",
+      "durationMin": 120,
+      "times": "Tuesday to Sunday; check the museum's site for hours",
+      "priceNote": "Ticketed — book on madparis.fr",
+      "priceLevel": 3,
+      "booking": true,
+      "quality": 4,
+      "uniqueness": 4,
+      "labels": [
+        "bookahead"
+      ],
+      "why": "Thirty years of the Dutch duo's haute couture, more than a hundred pieces, including the upside-down dresses, the meme gowns and the miniature dolls they dress like their clients. The MAD is Paris's best fashion museum and it stages shows well. Go on a weekday morning, because its fashion exhibitions draw long queues by the weekend.",
+      "source": "Musée des Arts décoratifs",
+      "url": "https://madparis.fr/Le-monde-de-Viktor-Rolf-30-ans-de-haute-couture",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "billie-holiday-philharmonie-2027",
+      "title": "Billie Holiday, légende noire at the Philharmonie",
+      "emoji": "🎷",
+      "categories": [
+        "exhibition",
+        "music",
+        "jazz"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "solo",
+        "couple",
+        "rainy",
+        "afternoon"
+      ],
+      "coords": [
+        48.8919,
+        2.3937
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 19,
+      "area": "Philharmonie de Paris, 221 avenue Jean-Jaurès (M5 Porte de Pantin)",
+      "start": "2027-01-22",
+      "end": "2027-07-11",
+      "durationMin": 120,
+      "times": "Tue–Fri 12–6pm, Sat–Sun 10am–6pm; closed Mondays",
+      "priceNote": "€16 · reduced €12 / €9 · under-12s free · booking required",
+      "priceLevel": 2,
+      "booking": true,
+      "quality": 4,
+      "uniqueness": 4,
+      "labels": [
+        "bookahead"
+      ],
+      "why": "The Philharmonie's music exhibitions are the best in Paris because you hear them as well as see them. This one follows Billie Holiday through her recordings, photographs and documents, and through artists she inspired, from Niki de Saint Phalle to Mickalene Thomas. Combine it with a walk through the Parc de la Villette.",
+      "source": "Philharmonie de Paris",
+      "url": "https://www.philharmoniedeparis.fr/fr/activite/exposition/30027-billie-holiday",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "mille-une-orchidees-2027",
+      "title": "Mille & Une Orchidées in the Grandes Serres",
+      "emoji": "🌸",
+      "categories": [
+        "exhibition",
+        "nature",
+        "family"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "couple",
+        "family",
+        "rainy",
+        "morning"
+      ],
+      "coords": [
+        48.8433,
+        2.36
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 5,
+      "area": "Grandes Serres, Jardin des Plantes, 57 rue Cuvier (M5/M10 Gare d'Austerlitz)",
+      "start": "2027-02-04",
+      "end": "2027-03-08",
+      "durationMin": 75,
+      "times": "Daily except Tuesdays, 10am–5pm in February, 10am–6pm 1–8 March; last entry an hour before closing",
+      "priceNote": "€7–9",
+      "priceLevel": 1,
+      "booking": false,
+      "quality": 4,
+      "uniqueness": 4,
+      "labels": [],
+      "why": "Thousands of orchids in the Jardin des Plantes' tropical glasshouse in the middle of February, when Paris is at its greyest. It's warm and humid, and the herbarium specimens on show date back two centuries. This is the 13th edition and weekends get crowded, so go on a weekday morning.",
+      "source": "Muséum national d'Histoire naturelle",
+      "url": "https://www.mnhn.fr/fr/exposition/mille-une-orchidees",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "dina-vierny-maillol-2027",
+      "title": "Dina Vierny: L'art et la liberté at the Musée Maillol",
+      "emoji": "🖼️",
+      "categories": [
+        "exhibition",
+        "art"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "solo",
+        "couple",
+        "rainy"
+      ],
+      "coords": [
+        48.8546,
+        2.3244
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 7,
+      "area": "Musée Maillol, 59-61 rue de Grenelle (M12 Rue du Bac)",
+      "start": "2027-01-13",
+      "end": "2027-05-02",
+      "durationMin": 90,
+      "times": "Daily 10.30am–6.30pm (museum reopens 13 January after works)",
+      "priceNote": "€18 · reduced €15.50 · 7–18 €10.50",
+      "priceLevel": 3,
+      "booking": true,
+      "quality": 4,
+      "uniqueness": 4,
+      "labels": [],
+      "why": "The museum reopens after works with a show about its own founder. Dina Vierny was Maillol's model at 15, smuggled refugees over the Pyrenees during the war, and later became the gallerist who championed the Russian avant-garde. The works by Matisse, Bonnard and Duchamp are there because she knew those artists.",
+      "source": "Musée Maillol",
+      "url": "https://museemaillol.com/expositions/dina-vierny-lart-et-la-liberte/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "faits-dhiver-2027",
+      "title": "Faits d'Hiver contemporary dance festival",
+      "emoji": "🩰",
+      "categories": [
+        "dance",
+        "festival",
+        "stage"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "solo",
+        "couple",
+        "evening",
+        "rainy"
+      ],
+      "coords": [
+        48.8635,
+        2.3628
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 3,
+      "area": "Le Carreau du Temple, Théâtre de la Bastille, micadanses and other venues",
+      "start": "2027-01-12",
+      "end": "2027-02-07",
+      "durationMin": 90,
+      "times": "Evening performances across the month; each show lists its own venue and time",
+      "priceNote": "Per show via the festival's billetterie",
+      "priceLevel": 2,
+      "booking": true,
+      "quality": 3,
+      "uniqueness": 4,
+      "labels": [
+        "bookahead"
+      ],
+      "why": "Paris's winter contemporary-dance festival: 46 performances and 12 premieres in small theatres across the city, at the dead point of January. Tickets cost a fraction of the Opéra's and the work is newer. Pick one show at the Carreau du Temple, which is a few minutes from the canal.",
+      "source": "Faits d'Hiver / micadanses",
+      "url": "https://www.faitsdhiver.com/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "retromobile-2027",
+      "title": "Rétromobile",
+      "emoji": "🚗",
+      "categories": [
+        "salon",
+        "cars",
+        "community"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "friends",
+        "family",
+        "rainy"
+      ],
+      "coords": [
+        48.8323,
+        2.2877
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 15,
+      "area": "Paris Expo Porte de Versailles (M12 / T2 / T3a)",
+      "start": "2027-02-03",
+      "end": "2027-02-07",
+      "durationMin": 240,
+      "times": "Wednesday 3 to Sunday 7 February; late opening to 10pm on Friday 5 February. Preview evening Tuesday 2 February, 6–11pm (€120)",
+      "priceNote": "€23 online · €25 at the door · under-12s free",
+      "priceLevel": 2,
+      "booking": true,
+      "quality": 3,
+      "uniqueness": 4,
+      "labels": [],
+      "why": "The great classic-car show: race cars, coachbuilt one-offs and auction lots, with even the most indifferent visitor tempted by a 1930s Bugatti. Allow half a day.",
+      "source": "Rétromobile (official FAQ)",
+      "url": "https://www.retromobile.com/en/pratical-info/faq",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "salon-agriculture-2027",
+      "title": "Salon international de l'Agriculture",
+      "emoji": "🐄",
+      "categories": [
+        "salon",
+        "food",
+        "family"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "family",
+        "friends",
+        "rainy"
+      ],
+      "coords": [
+        48.8323,
+        2.2877
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 15,
+      "area": "Paris Expo Porte de Versailles, 1 place de la Porte de Versailles (M12 / T2 / T3a)",
+      "start": "2027-02-27",
+      "end": "2027-03-07",
+      "durationMin": 300,
+      "times": "Daily 9am–7pm",
+      "priceNote": "About €17 adult (check on the official site)",
+      "priceLevel": 2,
+      "booking": true,
+      "quality": 4,
+      "uniqueness": 5,
+      "labels": [
+        "dontmiss"
+      ],
+      "why": "Every region of France brings its cows, cheese and wine to a hall in the 15th for nine days. It's the one place where a Parisian can taste Cantal, Corsican charcuterie and Jura wine in an hour, and it's where every politician comes to be photographed with a cow. Go on a weekday morning, start with the animals in Hall 1, and eat your way through the regions afterwards.",
+      "source": "Salon international de l'Agriculture",
+      "url": "https://www.salon-agriculture.com/",
       "type": "event",
       "provenance": "editorial",
       "lastVerified": "2026-12-18"

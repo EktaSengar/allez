@@ -305,49 +305,6 @@
       "phone": "+33 1 42 08 42 02"
     },
     {
-      "id": "cafe-oberkampf",
-      "title": "Café Oberkampf",
-      "emoji": "🍳",
-      "type": "cafe",
-      "categories": [
-        "food",
-        "coffee",
-        "brunch"
-      ],
-      "zone": 11,
-      "area": "3 rue Neuve Popincourt",
-      "price": 14,
-      "priceNote": "€10–18",
-      "durationMin": 75,
-      "minutesFromHome": 15,
-      "transit": "M5 to Oberkampf",
-      "why": "The shakshuka is the thing, and the banana bread is the other thing. Small, sunny, vegetarian-friendly, and the sort of place you end up going back to every month. Weekday mornings are calm; weekends mean a wait.",
-      "goodFor": [
-        "food",
-        "morning",
-        "couple",
-        "vegetarian"
-      ],
-      "indoor": true,
-      "labels": [
-        "foodmission",
-        "couple"
-      ],
-      "uniqueness": 3,
-      "quality": 5,
-      "url": "https://www.cafeoberkampf.com/",
-      "lastVerified": "2026-08-13",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Paris_-_Rue_Oberkampf_-_panoramio_%2836%29.jpg/500px-Paris_-_Rue_Oberkampf_-_panoramio_%2836%29.jpg",
-      "imageSubject": "Rue Oberkampf",
-      "imageCredit": "Wikimedia Commons",
-      "imageKind": "context",
-      "coords": [
-        48.86468,
-        2.37398
-      ],
-      "coordsFrom": "nominatim"
-    },
-    {
       "id": "belleville-brulerie",
       "title": "Brûlerie de Belleville",
       "emoji": "☕",
@@ -488,7 +445,7 @@
       "pairsWith": [
         "coulee-verte"
       ],
-      "url": "https://www.paris.fr/lieux/marche-beauvau-place-d-aligre-5480",
+      "url": "https://www.paris.fr/lieux/marche-couvert-beauvau-5480",
       "lastVerified": "2026-08-13",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/March%C3%A9_d%27Aligre.jpg/500px-March%C3%A9_d%27Aligre.jpg",
       "imageSubject": "Marché d'Aligre",
@@ -498,59 +455,8 @@
         48.8489,
         2.37832
       ],
-      "coordsFrom": "nominatim"
-    },
-    {
-      "id": "marche-enfants-rouges",
-      "title": "Marché des Enfants Rouges",
-      "emoji": "🍲",
-      "type": "market",
-      "categories": [
-        "market",
-        "food"
-      ],
-      "zone": 3,
-      "area": "39 rue de Bretagne",
-      "price": 15,
-      "priceNote": "Lunch €10–18",
-      "durationMin": 90,
-      "minutesFromHome": 18,
-      "transit": "M8 to Filles du Calvaire",
-      "days": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        0
-      ],
-      "times": "Tue–Sun, closed Monday",
-      "why": "The oldest covered market in Paris, running since 1615, now mostly food stalls where you eat at communal tables — Moroccan, Japanese, Italian, and an excellent vegetarian traiteur. Arrive before 12:30 on a weekend or you will not get a seat. Combine with the design shops on rue de Bretagne and rue Charlot.",
-      "goodFor": [
-        "food",
-        "weekend",
-        "couple",
-        "vegetarian"
-      ],
-      "indoor": true,
-      "labels": [
-        "foodmission",
-        "couple",
-        "weekend"
-      ],
-      "uniqueness": 4,
-      "quality": 4,
-      "url": "https://www.paris.fr/lieux/marche-couvert-des-enfants-rouges-5486",
-      "lastVerified": "2026-08-13",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/March%C3%A9_des_Enfants-Rouges%2C_Paris_May_2016.jpg/500px-March%C3%A9_des_Enfants-Rouges%2C_Paris_May_2016.jpg",
-      "imageSubject": "Marché des Enfants-Rouges",
-      "imageCredit": "Wikimedia Commons",
-      "imageKind": "subject",
-      "coords": [
-        48.86279,
-        2.36198
-      ],
-      "coordsFrom": "nominatim"
+      "coordsFrom": "nominatim",
+      "linkChecked": "2026-12-18"
     },
     {
       "id": "marche-saint-quentin",
@@ -592,7 +498,7 @@
       ],
       "uniqueness": 3,
       "quality": 4,
-      "url": "https://www.paris.fr/lieux/marche-couvert-saint-quentin-5490",
+      "url": "https://www.paris.fr/lieux/marche-couvert-saint-quentin-5474",
       "lastVerified": "2026-08-13",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/March%C3%A9_Saint-Quentin_%C3%A0_Paris_le_17_juillet_2015_-_12.jpg/500px-March%C3%A9_Saint-Quentin_%C3%A0_Paris_le_17_juillet_2015_-_12.jpg",
       "imageSubject": "Marché Saint-Quentin",
@@ -602,7 +508,8 @@
         48.87697,
         2.3552
       ],
-      "coordsFrom": "nominatim"
+      "coordsFrom": "nominatim",
+      "linkChecked": "2026-12-18"
     },
     {
       "id": "puces-vanves",
@@ -905,7 +812,7 @@
       "durationMin": 40,
       "minutesFromHome": 15,
       "transit": "M3 to Temple",
-      "why": "A cramped, brilliant art-book and magazine shop in the north Marais with a tiny gallery at the back and a courtyard. This is where you find the independent magazine you did not know existed. Around the corner from the Marché des Enfants Rouges — do both.",
+      "why": "A cramped, brilliant art-book and magazine shop in the north Marais with a tiny gallery at the back and a courtyard. This is where you find the independent magazine you did not know existed. The Carreau du Temple is across the street.",
       "goodFor": [
         "shop",
         "couple",
@@ -920,11 +827,9 @@
       ],
       "uniqueness": 4,
       "quality": 4,
-      "pairsWith": [
-        "marche-enfants-rouges"
-      ],
+      "pairsWith": [],
       "url": "https://ofrparis.com/",
-      "lastVerified": "2026-08-13",
+      "lastVerified": "2026-12-18",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Paris_rue_dupetit_thouars.jpg/500px-Paris_rue_dupetit_thouars.jpg",
       "imageSubject": "Rue Dupetit-Thouars",
       "imageCredit": "Wikimedia Commons",
@@ -1462,7 +1367,7 @@
       "pairsWith": [
         "marche-aligre"
       ],
-      "url": "https://www.paris.fr/lieux/coulee-verte-rene-dumont-2726",
+      "url": "https://www.paris.fr/lieux/coulee-verte-rene-dumont-1772",
       "lastVerified": "2026-08-13",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Promenade_plant%C3%A9e.JPG/500px-Promenade_plant%C3%A9e.JPG",
       "imageSubject": "Coulée verte René-Dumont",
@@ -1472,7 +1377,8 @@
         48.84084,
         2.40279
       ],
-      "coordsFrom": "osm-match"
+      "coordsFrom": "osm-match",
+      "linkChecked": "2026-12-18"
     },
     {
       "id": "petite-ceinture",
@@ -1512,7 +1418,7 @@
       ],
       "uniqueness": 5,
       "quality": 4,
-      "url": "https://www.paris.fr/pages/la-petite-ceinture-2652",
+      "url": "https://www.paris.fr/lieux/petite-ceinture-du-20e-pc-20-et-bois-de-charonne-19205",
       "lastVerified": "2026-08-13",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Pc_20eme.JPG/500px-Pc_20eme.JPG",
       "imageSubject": "Ligne de Petite Ceinture",
@@ -1522,7 +1428,8 @@
         48.8412,
         2.3
       ],
-      "coordsFrom": "arr-centroid"
+      "coordsFrom": "arr-centroid",
+      "linkChecked": "2026-12-18"
     },
     {
       "id": "passages-couverts",
@@ -1776,7 +1683,7 @@
     },
     {
       "id": "jardin-villemin",
-      "title": "Jardin Villemin",
+      "title": "Jardin Villemin – Mahsa Jina Amini",
       "emoji": "🌻",
       "type": "park",
       "categories": [
@@ -1808,7 +1715,7 @@
       ],
       "uniqueness": 2,
       "quality": 4,
-      "url": "https://www.paris.fr/lieux/jardin-villemin-1794",
+      "url": "https://www.paris.fr/lieux/jardin-villemin-mahsa-jina-amini-1798",
       "lastVerified": "2026-08-13",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Jardin_Villemin_%40_Paris_%2833114056303%29.jpg/500px-Jardin_Villemin_%40_Paris_%2833114056303%29.jpg",
       "imageSubject": "Jardin Villemin",
@@ -1818,7 +1725,8 @@
         50.35828,
         3.52168
       ],
-      "coordsFrom": "nominatim"
+      "coordsFrom": "nominatim",
+      "linkChecked": "2026-12-18"
     },
     {
       "id": "la-cuisine-paris",
@@ -2498,7 +2406,7 @@
         }
       ],
       "url": "https://www.lepotagerdumarais.fr/",
-      "lastVerified": "2026-08-16",
+      "lastVerified": "2026-12-18",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Rue_Rambuteau_-_Paris_I_%28FR75%29_-_2023-05-07_-_2.jpg/500px-Rue_Rambuteau_-_Paris_I_%28FR75%29_-_2023-05-07_-_2.jpg",
       "imageSubject": "Rue Rambuteau",
       "imageKind": "context",
@@ -2512,68 +2420,6 @@
       "hoursFrom": "openstreetmap (discovery index)",
       "hoursChecked": "2026-09-23",
       "phone": "+33 1 57 40 98 57"
-    },
-    {
-      "id": "chez-alain-miam-miam",
-      "title": "Chez Alain Miam Miam",
-      "emoji": "🥪",
-      "type": "restaurant",
-      "categories": [
-        "food",
-        "restaurant",
-        "market",
-        "cheap"
-      ],
-      "zone": 3,
-      "area": "Marché des Enfants Rouges",
-      "price": 12,
-      "priceNote": "~€10–13",
-      "durationMin": 60,
-      "minutesFromHome": 18,
-      "transit": "M8 to Filles du Calvaire",
-      "why": "A man in the oldest covered market in Paris making one thing — an enormous galette-wrapped sandwich, assembled slowly and theatrically while you wait, with comté, avocado, herbs and chilli. The queue is long because he refuses to hurry. Go at 11:30 before the market fills, eat it standing at the counter.",
-      "goodFor": [
-        "food",
-        "cheap",
-        "couple",
-        "morning",
-        "vegetarian"
-      ],
-      "indoor": true,
-      "labels": [
-        "cheap",
-        "hiddengem",
-        "foodmission",
-        "couple"
-      ],
-      "uniqueness": 5,
-      "quality": 5,
-      "pairings": [
-        {
-          "emoji": "🧺",
-          "text": "You are already in the Marché des Enfants Rouges",
-          "id": "marche-enfants-rouges"
-        },
-        {
-          "emoji": "📖",
-          "text": "Ofr. for magazines, four minutes",
-          "id": "ofr-bookshop"
-        }
-      ],
-      "url": "https://www.google.com/maps/search/Chez+Alain+Miam+Miam+March%C3%A9+des+Enfants+Rouges",
-      "lastVerified": "2026-08-16",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/March%C3%A9_des_Enfants-Rouges%2C_Paris_May_2016.jpg/500px-March%C3%A9_des_Enfants-Rouges%2C_Paris_May_2016.jpg",
-      "imageSubject": "Marché des Enfants-Rouges",
-      "imageKind": "subject",
-      "imageCredit": "Wikimedia Commons",
-      "coords": [
-        48.86227,
-        2.36195
-      ],
-      "coordsFrom": "osm-match",
-      "hours": "Tu-Su 09:00-17:00",
-      "hoursFrom": "openstreetmap (discovery index)",
-      "hoursChecked": "2026-09-23"
     },
     {
       "id": "gonfle",
