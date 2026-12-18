@@ -2,7 +2,7 @@
   "generated": "2026-12-18",
   "window": {
     "from": "2026-08-13",
-    "to": "2027-01-06"
+    "to": "2027-02-05"
   },
   "note": "Time-sensitive entries. Anything past its `end` date is pruned automatically by scripts/refresh.mjs. Verify prices and times at the official URL before travelling.",
   "items": [
@@ -298,7 +298,6 @@
     {
       "id": "la-defense-christmas-market-2026",
       "festival": "christmas",
-      "provisional": true,
       "title": "La Défense Christmas market",
       "emoji": "🎁",
       "categories": [
@@ -321,7 +320,7 @@
       "coordsFrom": "hand-placed at the venue",
       "area": "Parvis de La Défense (M1 / RER A)",
       "start": "2026-11-12",
-      "end": "2026-12-31",
+      "end": "2027-01-03",
       "durationMin": 120,
       "priceNote": "Free",
       "priceLevel": 0,
@@ -329,17 +328,18 @@
       "quality": 3,
       "uniqueness": 3,
       "labels": [],
-      "why": "The biggest market in the Paris region: about 300 chalets among the towers, and the one to come to if you want to do actual present-shopping. It's one Line 1 ride from the centre. Weekday lunchtimes are full of office crowds, so weekend mornings are calmer.",
+      "why": "The biggest market in the Paris region: about 300 chalets among the towers, and the one to come to if you want to do actual present-shopping. It's one Line 1 ride from the centre. Weekday lunchtimes are full of office crowds, so weekend mornings are calmer. After the chalets close on 31 December, Le Sommet, with its real-ice rink, giant tree and evening music stage, stays open until 3 January, and the closing party is on Saturday 2 January.",
       "source": "Paris La Défense",
-      "url": "https://parisladefense.com/",
+      "url": "https://www.parisladefense.com/fr/programme/agenda/marche-de-noel-2026",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/La_D%C3%A9fense_Juin_2025.jpg/500px-La_D%C3%A9fense_Juin_2025.jpg",
       "imageSubject": "La Défense",
       "imageKind": "context",
       "type": "event",
       "provenance": "editorial",
-      "lastVerified": "2026-10-12",
+      "lastVerified": "2026-12-18",
       "imageCredit": "Wikimedia Commons",
-      "vibe": "Three hundred chalets under the towers"
+      "vibe": "Three hundred chalets under the towers",
+      "times": "Market chalets until 31 December; Le Sommet (ice rink, giant tree, stage, bar) until Sunday 3 January. Mon–Wed 11am–9pm, Thu to 10pm, Fri to 11pm, Sat 10am–11pm, Sun to 9.30pm. 24 & 31 Dec close 6pm; 25 Dec & 1 Jan open 3pm"
     },
     {
       "id": "champs-elysees-illuminations-2026",
@@ -747,6 +747,341 @@
       "imageSubject": "Stade de France",
       "imageKind": "subject",
       "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "grand-rex-feerie-des-eaux-2026",
+      "title": "La Féerie des Eaux at Le Grand Rex",
+      "emoji": "⛲",
+      "categories": [
+        "christmas",
+        "show",
+        "family",
+        "film"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "family",
+        "rainy",
+        "afternoon"
+      ],
+      "coords": [
+        48.8707,
+        2.3477
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 2,
+      "area": "Le Grand Rex, 1 boulevard Poissonnière (M8/M9 Bonne Nouvelle)",
+      "start": "2026-12-19",
+      "end": "2027-01-03",
+      "startTime": "10:30",
+      "durationMin": 135,
+      "times": "Four sessions a day: 10.30am, 1.15pm, 4pm and 7pm. Each runs about 2h15 including the film",
+      "priceNote": "Tickets from Le Grand Rex. VIP €45–50. Sessions sell out",
+      "priceLevel": 2,
+      "booking": true,
+      "quality": 4,
+      "uniqueness": 5,
+      "labels": [
+        "bookahead"
+      ],
+      "why": "Before the Christmas film, the Grand Rex's art-deco auditorium fills with fountains: more than a thousand water jets on stage, choreographed to music and light. It's a Paris family tradition that dates back decades. The show comes only with the Disney film (Billie this year), and sessions sell out, so book before you go.",
+      "source": "Le Grand Rex",
+      "url": "https://www.legrandrex.com/cinema/5346",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18",
+      "festival": "christmas"
+    },
+    {
+      "id": "nye-concert-sainte-chapelle-2026",
+      "title": "New Year's Eve concert at the Sainte-Chapelle",
+      "emoji": "🎻",
+      "categories": [
+        "music",
+        "classical",
+        "new-year"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "couple",
+        "evening"
+      ],
+      "coords": [
+        48.8554,
+        2.345
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 1,
+      "area": "Sainte-Chapelle, 8 boulevard du Palais (M4 Cité)",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "startTime": "19:30",
+      "durationMin": 90,
+      "times": "Thursday 31 December, 7.30pm. Les Solistes Français, with Sabine Revault d'Allonnes and Paul Rouger",
+      "priceNote": "€20–60",
+      "priceLevel": 3,
+      "booking": true,
+      "quality": 4,
+      "uniqueness": 5,
+      "labels": [
+        "bookahead"
+      ],
+      "why": "A string concert under the Sainte-Chapelle's fifteen metres of stained glass, early enough to leave plenty of time for midnight elsewhere. Saint-Eustache (Vivaldi's Four Seasons, 8pm) and Saint-Séverin (soprano, trumpet and organ, 8pm) also hold concerts that night if this one is sold out. Seats are unreserved, so arrive early for one near the front.",
+      "source": "Offi · agendaculturel.fr",
+      "url": "https://www.offi.fr/concerts/sainte-chapelle-3106/orchestre-les-solistes-francais-sabine-revault-dallonnes-et-paul-rouger-3346844.html",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18",
+      "festival": "new-year"
+    },
+    {
+      "id": "crl10-green-book-cine-debat-2026",
+      "title": "Green Book: film and discussion",
+      "emoji": "🎬",
+      "categories": [
+        "film",
+        "talk",
+        "free"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "solo",
+        "free",
+        "afternoon",
+        "rainy"
+      ],
+      "coords": [
+        48.8736,
+        2.3646
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 10,
+      "area": "Espace Jemmapes, 116 quai de Jemmapes",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "startTime": "16:00",
+      "durationMin": 180,
+      "times": "Tuesday 22 December, 4pm to 7pm",
+      "priceNote": "Free",
+      "priceLevel": 0,
+      "booking": false,
+      "quality": 3,
+      "uniqueness": 2,
+      "labels": [],
+      "why": "A free screening of Green Book followed by a discussion, held during the school holidays in CRL10's hall by the canal. The discussion will be in French. It's a calm afternoon in the run-up to Christmas.",
+      "source": "CRL10 (crl10.net)",
+      "url": "https://www.crl10.net/index.php/nos-evenements-actuels-et-a-venir/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "crl10-cuisine-jeux-vacances-2026",
+      "title": "Holiday cooking and board games at Château-Landon",
+      "emoji": "🍲",
+      "categories": [
+        "family",
+        "food",
+        "games",
+        "free"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "family",
+        "free",
+        "afternoon",
+        "rainy"
+      ],
+      "coords": [
+        48.8829,
+        2.3627
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 10,
+      "area": "Centre Château-Landon, 31 rue du Château-Landon",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "startTime": "14:00",
+      "durationMin": 240,
+      "times": "Wednesday 23 December, 2pm to 6pm",
+      "priceNote": "Free",
+      "priceLevel": 0,
+      "booking": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "labels": [],
+      "why": "A free holiday afternoon at the Château-Landon centre with cooking together and board games for families and neighbours. It's a useful, low-key thing to do with children the day before Christmas Eve.",
+      "source": "CRL10 (crl10.net)",
+      "url": "https://www.crl10.net/index.php/nos-evenements-actuels-et-a-venir/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "crl10-the-dansant-2027-01",
+      "title": "Thé dansant: Alors on danse !",
+      "emoji": "🕺",
+      "categories": [
+        "dance",
+        "free"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "couple",
+        "free",
+        "afternoon"
+      ],
+      "coords": [
+        48.8697,
+        2.3606
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 10,
+      "area": "Centre Jean Verdier, 11 rue de Lancry",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "startTime": "17:00",
+      "durationMin": 120,
+      "times": "Friday 15 January, 5pm to 7pm",
+      "priceNote": "Free",
+      "priceLevel": 0,
+      "booking": false,
+      "quality": 3,
+      "uniqueness": 4,
+      "labels": [],
+      "why": "An old-fashioned tea dance in a 10th-arrondissement community hall: waltz, paso doble and a bit of rock. It draws all ages, mostly locals and often older dancers, and it's free.",
+      "source": "CRL10 (crl10.net)",
+      "url": "https://www.crl10.net/index.php/nos-evenements-actuels-et-a-venir/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "crl10-scene-arts-2-2027",
+      "title": "Scène Art's #2",
+      "emoji": "🎤",
+      "categories": [
+        "music",
+        "theatre",
+        "open-stage"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "friends",
+        "evening"
+      ],
+      "coords": [
+        48.8736,
+        2.3646
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 10,
+      "area": "Espace Jemmapes, 116 quai de Jemmapes",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "startTime": "20:00",
+      "durationMin": 120,
+      "times": "Friday 29 January, 8pm to 10pm",
+      "priceNote": "Booking on CRL10's site",
+      "priceLevel": 0,
+      "booking": true,
+      "quality": 3,
+      "uniqueness": 3,
+      "labels": [],
+      "why": "A mixed bill of music, theatre and dance from CRL10's own performers and invited artists, on the small stage at Espace Jemmapes.",
+      "source": "CRL10 (crl10.net)",
+      "url": "https://www.crl10.net/index.php/nos-evenements-actuels-et-a-venir/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "crl10-nuit-du-theatre-2027",
+      "title": "Nuit du théâtre 2027",
+      "emoji": "🎭",
+      "categories": [
+        "theatre",
+        "free",
+        "festival"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "friends",
+        "free",
+        "evening"
+      ],
+      "coords": [
+        48.8736,
+        2.3646
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 10,
+      "area": "Espace Jemmapes, 116 quai de Jemmapes",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "startTime": "16:00",
+      "durationMin": 480,
+      "times": "Saturday 30 January, 4pm to midnight",
+      "priceNote": "Free",
+      "priceLevel": 0,
+      "booking": false,
+      "quality": 4,
+      "uniqueness": 4,
+      "labels": [],
+      "why": "Eight hours of theatre in one night at Espace Jemmapes: short plays and scenes from amateur and semi-professional companies in the 10th, one after another, from late afternoon until midnight. You can come and go between pieces, and it's free.",
+      "source": "CRL10 (crl10.net)",
+      "url": "https://www.crl10.net/index.php/nos-evenements-actuels-et-a-venir/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "crl10-karaoke-hiver-2027",
+      "title": "Winter karaoke at Centre Jean Verdier",
+      "emoji": "🎙️",
+      "categories": [
+        "music",
+        "free",
+        "social"
+      ],
+      "indoor": true,
+      "weatherSensitive": false,
+      "goodFor": [
+        "friends",
+        "free",
+        "evening"
+      ],
+      "coords": [
+        48.8697,
+        2.3606
+      ],
+      "coordsFrom": "hand-placed at the venue",
+      "zone": 10,
+      "area": "Centre Jean Verdier, 11 rue de Lancry",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "startTime": "19:00",
+      "durationMin": 120,
+      "times": "Friday 5 February, 7pm to 9pm",
+      "priceNote": "Free",
+      "priceLevel": 0,
+      "booking": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "labels": [],
+      "why": "A free neighbourhood karaoke night in a community centre near Canal Saint-Martin, mostly French songs and no judgement. It's an easy way to meet the 10th outside a bar.",
+      "source": "CRL10 (crl10.net)",
+      "url": "https://www.crl10.net/index.php/nos-evenements-actuels-et-a-venir/",
+      "type": "event",
+      "provenance": "editorial",
+      "lastVerified": "2026-12-18"
     }
   ]
 }
