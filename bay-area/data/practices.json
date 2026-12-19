@@ -1,47 +1,12 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "window": {
-    "from": "2026-12-18",
-    "to": "2027-03-18"
+    "from": "2026-12-19",
+    "to": "2027-03-19"
   },
   "source": "Our415 · SF Rec & Park, data.sfgov.org · Luma",
   "note": "Things you take up rather than attend — `mode: \"do\"`. Luma is most of it: the tech, AI and design evenings the Bay is thick with. Our415 adds Rec & Park's recurring dance and art classes, whose weekdays the feed states outright; its sport drop-ins are deliberately left for the Sport tab. Lines are assembled from each record's own fields. These are `sourced` records and rank below anything hand-written. The gate lives in scripts/practices.mjs; pruned daily by scripts/refresh.mjs.",
   "items": [
-    {
-      "id": "prac-our415-44834rpd",
-      "title": "Drop-in: Aztec Dancing",
-      "emoji": "💃",
-      "type": "class",
-      "mode": "do",
-      "categories": [
-        "dance",
-        "learn"
-      ],
-      "zone": "st-mary-s-park",
-      "area": "St. Mary's Rec Center",
-      "coords": [
-        37.734138000001,
-        -122.421924000002
-      ],
-      "start": "2026-09-17",
-      "end": "2026-12-31",
-      "days": [
-        4
-      ],
-      "times": "18:30–20:00",
-      "why": "Dance class · weekly, Sep–Dec",
-      "price": 0,
-      "priceNote": "Free",
-      "labels": [
-        "free",
-        "learn"
-      ],
-      "url": "https://sfrecpark.org/register",
-      "source": "Our415 — SF Rec & Park, data.sfgov.org",
-      "lastVerified": "2026-12-18",
-      "quality": 3,
-      "uniqueness": 3
-    },
     {
       "id": "prac-our415-43736rpd",
       "title": "Drop-in: Ballroom Dance",
@@ -74,7 +39,7 @@
       ],
       "url": "https://sfrecpark.org/register",
       "source": "Our415 — SF Rec & Park, data.sfgov.org",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "quality": 3,
       "uniqueness": 3
     },
@@ -107,157 +72,42 @@
       ],
       "url": "https://sfrecpark.org/register",
       "source": "Our415 — SF Rec & Park, data.sfgov.org",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "quality": 3,
       "uniqueness": 3
     },
     {
-      "id": "luma-evtWXHROoNOwnhhXp0",
-      "title": "SGLang × Snowflake Meetup",
-      "emoji": "💻",
-      "type": "event",
+      "id": "prac-our415-44834rpd",
+      "title": "Drop-in: Aztec Dancing",
+      "emoji": "💃",
+      "type": "class",
       "mode": "do",
       "categories": [
-        "tech",
+        "dance",
         "learn"
       ],
-      "zone": "north-fair-oaks",
-      "area": "135 Constitution Dr, Menlo Park, CA 94025, USA",
+      "zone": "st-mary-s-park",
+      "area": "St. Mary's Rec Center",
       "coords": [
-        37.4850527,
-        -122.1762167
+        37.734138000001,
+        -122.421924000002
       ],
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "why": "SGLang × Snowflake Meetup One Moment. Many Modalities. Friday, December 18, 2026 · 1:00–4:00 PM PT Silicon Valley AI Hub at Snowflake 135 Constitution Drive, 8th Floor, Menlo Park, CA 94025 Join the SGLang OmnSGLang × Snowflake Meetup One Moment. Many Modalities. 📅 Friday, December 18, 2026 · 1:00–4:00 PM PT 📍 Silico",
-      "url": "https://luma.com/lt8l5qot",
-      "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
-      "indoor": true,
+      "start": "2026-09-17",
+      "end": "2026-12-31",
+      "days": [
+        4
+      ],
+      "times": "18:30–20:00",
+      "why": "Dance class · weekly, Sep–Dec",
+      "price": 0,
+      "priceNote": "Free",
       "labels": [
-        "learn",
-        "afterwork"
-      ],
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "luma-evtcSBiesq3I4p5SgJ",
-      "title": "Holiday Party",
-      "emoji": "💻",
-      "type": "event",
-      "mode": "do",
-      "categories": [
-        "tech",
+        "free",
         "learn"
       ],
-      "zone": "telegraph-hill",
-      "area": "Harrington's Bar and Grill - Irish Pub, 245 Front St, San Francisco, CA 94111, U",
-      "coords": [
-        37.794027199999995,
-        -122.399087
-      ],
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "why": "It’s been quite a year, and we’d love to get everyone together one more time before the holidays! Join House of 434 and TechThrive Ventures for a holiday evening at Harrington’s in San Francisco. Whether you’ve been to one of our gatherings this year or are joining us for the first time, we’d love to see you. Come catc",
-      "url": "https://luma.com/5k9h6jse",
-      "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
-      "indoor": true,
-      "labels": [
-        "learn",
-        "afterwork"
-      ],
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "luma-evtHRLYHxMERL5dZ4g",
-      "title": "Ugly Sweater Robot Holiday Party @ Mission Robotics",
-      "emoji": "💻",
-      "type": "event",
-      "mode": "do",
-      "categories": [
-        "tech",
-        "learn"
-      ],
-      "zone": "mission",
-      "area": null,
-      "coords": [
-        37.75912977579582,
-        -122.41050892234065
-      ],
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "why": "Dear Santa, This Christmas we made a robot hang an ornament on a tree. It made no mistakes. xo On Friday, Mission Robotics and Tech Makers are throwing our first Ugly Sweater Robot Holiday Party. Wear your worst and come see what local robotics teams have been building. We’ll have short live demos, music, and robots in",
-      "url": "https://luma.com/mission-ugly-sweater",
-      "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
-      "indoor": true,
-      "labels": [
-        "learn",
-        "afterwork"
-      ],
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "luma-evtcsxiCcL60nQPff2",
-      "title": "Public Data Cultures",
-      "emoji": "💻",
-      "type": "event",
-      "mode": "do",
-      "categories": [
-        "tech",
-        "learn"
-      ],
-      "zone": "union-square",
-      "area": "tiat, 151 Powell St, San Francisco, CA 94102, USA",
-      "coords": [
-        37.7861601,
-        -122.4082452
-      ],
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "why": "Join us for an evening book talk on Public Data Cultures with Jonathan W. Y. Gray. The book nurtures critical and creative engagements with public data as cultural material, medium of participation and as site of transnational politics. It explores how activists, artists, journalists, and others work with public data a",
-      "url": "https://luma.com/tiat-w8pi",
-      "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
-      "indoor": true,
-      "labels": [
-        "learn",
-        "afterwork"
-      ],
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "luma-evtv3DA7QN5SNn2y1a",
-      "title": "Models of One: A Post-NeurIPS Mixer for Personalization AI Folks",
-      "emoji": "🤖",
-      "type": "event",
-      "mode": "do",
-      "categories": [
-        "tech",
-        "learn"
-      ],
-      "zone": "san-mateo",
-      "area": "18 N San Mateo Dr, San Mateo, CA 94401, USA",
-      "coords": [
-        37.5669709,
-        -122.3266151
-      ],
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "why": "About Models keep getting better at anything that can be checked. Benchmarks saturate in months, and whatever has a verifiable reward gets solved. What stays scarce is the part that can't be generated: what a real person wants, what they come back for, and what they judge to be good. We think that makes 2027 the year o",
-      "url": "https://luma.com/noi3gm5n",
-      "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
-      "indoor": true,
-      "labels": [
-        "learn",
-        "afterwork"
-      ],
+      "url": "https://sfrecpark.org/register",
+      "source": "Our415 — SF Rec & Park, data.sfgov.org",
+      "lastVerified": "2026-12-19",
       "quality": 3,
       "uniqueness": 3
     },
@@ -282,7 +132,37 @@
       "why": "Degrees of Freedom is the builders night for the Embodied AI community, back every other Monday. Bring the gripper you built at your kitchen table, the sim that runs beautifully until you try it on hardware, or the policy you’ve been training on your laptop. For two hours, the builders at the next bench are your labmat",
       "url": "https://luma.com/mission-915y",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
+      "indoor": true,
+      "labels": [
+        "learn",
+        "afterwork"
+      ],
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "luma-evtIRbFscCVHyIBmXz",
+      "title": "Retro Gaming with Voice AI: Build your own interactive fiction game",
+      "emoji": "🤖",
+      "type": "event",
+      "mode": "do",
+      "categories": [
+        "tech",
+        "learn"
+      ],
+      "zone": "rincon-hill",
+      "area": "505 Howard St, San Francisco, CA 94105, USA",
+      "coords": [
+        37.7882676,
+        -122.3961811
+      ],
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "why": "Make your own Zork-style game, but with voice AI. Classic text adventures had you typing \"go north\" and \"open mailbox.\" In this hands-on night at the Deepgram Event Hub, you'll build an interactive fiction game you play with your voice: players speak their moves, and your game talks back. What you'll do: Play a voice-p",
+      "url": "https://luma.com/r2wpqpe0",
+      "source": "Luma — San Francisco",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -312,7 +192,37 @@
       "why": "Spend a Saturday building something real with Spacefast, Linq, and Claude. Bring an idea, or come without one and we'll help you find it. You'll go from a blank page to a live site or app you can share with a link by the end of the day. No coding experience needed. When: Saturday, January 9, 10 a.m. to 5 p.m. PT Where:",
       "url": "https://luma.com/z93jj7oa",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
+      "indoor": true,
+      "labels": [
+        "learn",
+        "afterwork"
+      ],
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "luma-evtNBI0Pr0jL5EmqDN",
+      "title": "The AI Digital Health Stack @ JPM: Hosted by Mito, Asteroid, Knowtex & Junction",
+      "emoji": "🤖",
+      "type": "event",
+      "mode": "do",
+      "categories": [
+        "tech",
+        "learn"
+      ],
+      "zone": "west-soma",
+      "area": "House of AI, 40 Boardman Pl, San Francisco, CA 94103, USA",
+      "coords": [
+        37.774522999999995,
+        -122.40312300000001
+      ],
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "why": "JPM week kicks off in San Francisco. Before the week gets busy, join healthcare executives, founders, and investors building AI that actually runs in healthcare. Hosted by four companies working on four different parts of the system: 🩸 Mito Health (YC S24): Direct-to-consumer lab testing and longevity care at cost. We",
+      "url": "https://luma.com/jpmhealth2027",
+      "source": "Luma — San Francisco",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -342,7 +252,37 @@
       "why": "Join us on January 11th for our third developer meetup in San Francisco. Speakers Paul Klein, Founder & CEO, Browserbase. The Internet Wasn’t Built for Agents David Crawshaw, Co-founder & CEO, exe Third speaker to be announced shortly Expect short technical talks, Q&A, good food, drinks, and even better company. As alw",
       "url": "https://luma.com/exe-8qza",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
+      "indoor": true,
+      "labels": [
+        "learn",
+        "afterwork"
+      ],
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "luma-evt4LEUvtFEY8XM4y8",
+      "title": "JPM Health Breakfast with Kindred Ventures",
+      "emoji": "💻",
+      "type": "event",
+      "mode": "do",
+      "categories": [
+        "tech",
+        "learn"
+      ],
+      "zone": "telegraph-hill",
+      "area": null,
+      "coords": [
+        37.79547600416524,
+        -122.40580467103456
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "why": "Join Kindred Ventures and a curated group of leaders from care delivery, payers, diagnostics, and health AI to ask where the system breaks and how to fix it. Detection is improving faster than delivery. Better screening modalities and updated guidelines are widening the care gap, with patients unscreened, under-treated",
+      "url": "https://luma.com/llzgq62j",
+      "source": "Luma — San Francisco",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -372,7 +312,7 @@
       "why": "Come to this Compound Research Day with Benchling to understand the emerging field of bio data factories. We will have several speakers discussing their data factory platforms and sales to pharma and AI labs. We will also have a couple speakers discussing what's next. What about factories for building new bio assays? W",
       "url": "https://luma.com/6izmo2nt",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -402,7 +342,7 @@
       "why": "Join us during JPM for an evening exploring how AI is changing our ability to understand, design, and engineer biology. Featuring Melissa J. Moore (co-founder of Kerna Labs and former CSO of Moderna), our fireside conversation will explore what’s being built today, the scientific challenges that remain, and the opportu",
       "url": "https://luma.com/xg484rl4",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -432,7 +372,37 @@
       "why": "Bay Area · Thursday, January 14, 2027 · 4:30–8:30 PM, 150 RSVPs Join us for three technical panels on how AI agents learn, then continue the conversation over drinks x 🍽️ dinner with founders, researchers, enterprise leaders, and investors. For the third AI Infra Night, we’re bringing together AI founders, researchers",
       "url": "https://luma.com/openst-an10",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
+      "indoor": true,
+      "labels": [
+        "learn",
+        "afterwork"
+      ],
+      "quality": 3,
+      "uniqueness": 3
+    },
+    {
+      "id": "luma-evtLMowomyVGu6iQKF",
+      "title": "AI x Fashion Coffee Club | Azzedine Alaïa: Sculpting Fashion",
+      "emoji": "🤖",
+      "type": "event",
+      "mode": "do",
+      "categories": [
+        "tech",
+        "learn"
+      ],
+      "zone": "seacliff",
+      "area": "Legion of Honor, 100 34th Ave, San Francisco, CA 94121, USA",
+      "coords": [
+        37.784466099999996,
+        -122.50084190000001
+      ],
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "why": "A Saturday morning of fashion, art & coffee. Join us for a special edition of our Fashion Coffee Club: a private group visit to Azzedine Alaïa: Sculpting Fashion at the Legion of Honor, accompanied by a museum tour guide. Discover the world of one of fashion's most iconic couturiers, his extraordinary craftsmanship and",
+      "url": "https://luma.com/87zezroa",
+      "source": "Luma — San Francisco",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -462,7 +432,7 @@
       "why": "Baseten is proud to present Heavyweights, a series of talks where AI founders learn from the greats. Join us at Baseten for an evening with Harpreet Arora, Head of AI Infrastructure at Vercel, and Mudith Jayasekara, Baseten’s Co-head of Model Training. They’ll cover topics like: When and why to shift to open-weight mod",
       "url": "https://luma.com/baseten-97ef",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -492,7 +462,7 @@
       "why": "2027 is the year of Good MCP Design! We’re bringing MCP industry leaders together to share their most coveted MCP design tips. If you're building a server and you want to make sure it works, this one's for you. + Food, drinks, and cool people of course. A few things we’ll get into: How to turn an API into a set of tool",
       "url": "https://luma.com/mn91052a",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -522,7 +492,7 @@
       "why": "Build agents that ship. $20,000+ in cash and prizes. Join Anthropic and Postman for a one-day hackathon around building real-world AI applications. Start with opening keynotes, then spend the day building alongside hundreds of developers with Postman’s AI developer stack and Anthropic’s Claude Code. Show off your skill",
       "url": "https://luma.com/anthropic-postman-SF-hackathon",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -552,7 +522,7 @@
       "why": "COMPUTE is the conference dedicated to the new infrastructure layer powering AI, agents, and the next generation of cloud computing. Bringing together industry leaders, founders, and builders shaping the future of AI infrastructure. Announced Speakers Ivan Burazin — Co-founder & CEO of Daytona Patrick Collison — Co-fou",
       "url": "https://luma.com/daytona-compute",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -582,7 +552,7 @@
       "why": "Join us at the Silicon Valley AI Hub in Menlo Park on February 4th for the Silicon Valley Physical AI Workshop and Meetup, hosted by Voxel51. The evening opens with networking, food, and drinks, followed by a hands-on workshop on building physical AI applications with Voxel51, from curating robotics and sensor datasets",
       "url": "https://luma.com/silicon-valley-physical-ai-workshop-and-meetup-feb",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -612,7 +582,7 @@
       "why": "PlatformCon is coming to San Francisco! Every year we celebrate platform engineering in London, New York and Sydney. And every time we’re in NYC, you ask us when are you coming to the West Coast? So here we are, San Francisco! With TWO full days of platform engineering in your city in 2027 20+ live sessions, 20+ speake",
       "url": "https://luma.com/platformcon-sf27",
       "source": "Luma — San Francisco",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -642,7 +612,7 @@
       "why": "Hosted by Dr. Paul Fang & Apera AI",
       "url": "https://luma.com/ljb84rpk",
       "source": "Luma — Bay Area Founders Club",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -672,7 +642,7 @@
       "why": "Hosted by Alumni Ventures & 4 others",
       "url": "https://luma.com/ai-meets-private-markets-sf-2026",
       "source": "Luma — Bay Area Founders Club",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -702,7 +672,7 @@
       "why": "Hosted by Shilpi Nayak & Silicon Valley AI Hub",
       "url": "https://luma.com/houseof-2lat",
       "source": "Luma — Bay Area Founders Club",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
@@ -732,7 +702,7 @@
       "why": "Hosted by Victoria & Magnimind Academy",
       "url": "https://luma.com/8zthwjhz",
       "source": "Luma — Open Source for AI",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-19",
       "indoor": true,
       "labels": [
         "learn",
