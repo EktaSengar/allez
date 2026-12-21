@@ -1,370 +1,16 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "window": {
-    "from": "2026-12-20",
-    "to": "2027-02-18"
+    "from": "2026-12-21",
+    "to": "2027-02-19"
   },
   "source": "NYC Permitted Event Information (data.cityofnewyork.us) · Luma — New York",
   "note": "What the sources that publish say is on. Facts with a source and no opinion — these land in the \"sourced\" tier, below anything a person wrote. Which halves ran is what the pack declares in `City.events` and `City.luma`; the tech and AI evenings go to practices.json instead, and LUMA_TECH in scripts/ics.mjs is the one line that decides which file an evening lands in.",
   "counts": {
-    "permits": 16,
-    "luma": 18
+    "permits": 14,
+    "luma": 16
   },
   "items": [
-    {
-      "id": "permits-898922",
-      "title": "Columbia Thursday Sunday Greenmarket",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "morningside-heights",
-      "area": "Broadway, West 113th Street to West 116th Street",
-      "coords": [
-        40.80705,
-        -73.9646
-      ],
-      "start": "2026-12-20",
-      "end": "2027-01-17",
-      "days": [
-        0,
-        4
-      ],
-      "why": "Farmers Market on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.80705&mlon=-73.9646#map=18/40.80705/-73.9646",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "e/e4/West_116th_Street_-_Morningside.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-898937",
-      "title": "Cortelyou Greenmarket Sunday",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "flatbush-west-ditmas-park-parkville",
-      "area": "Cortelyou Road, Rugby Road to Argyle Road",
-      "coords": [
-        40.64063,
-        -73.96574
-      ],
-      "start": "2026-12-20",
-      "end": "2027-01-17",
-      "days": [
-        0
-      ],
-      "why": "Farmers Market on Cortelyou Road in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.64063&mlon=-73.96574#map=18/40.64063/-73.96574",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "f/f1/RPDC_Flatbush_jeh.JPG",
-      "ik": "c"
-    },
-    {
-      "id": "permits-898910",
-      "title": "Jackson Heights Greenmarket Sunday",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "jackson-heights",
-      "area": "79th Street, Northern Boulevard to 34th Avenue",
-      "coords": [
-        40.75406,
-        -73.88793
-      ],
-      "start": "2026-12-20",
-      "end": "2027-01-17",
-      "days": [
-        0
-      ],
-      "why": "Farmers Market on 79th Street in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.75406&mlon=-73.88793#map=18/40.75406/-73.88793",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "1/14/74th_St_shopping_Jax_Hts_jeh.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-898918",
-      "title": "Forest Hills Greenmarket Sunday",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "forest-hills",
-      "area": "Queens Boulevard, 69th Road to 70th Avenue",
-      "coords": [
-        40.72251,
-        -73.84694
-      ],
-      "start": "2026-12-20",
-      "end": "2027-01-17",
-      "days": [
-        0
-      ],
-      "why": "Farmers Market on Queens Boulevard in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.72251&mlon=-73.84694#map=18/40.72251/-73.84694",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "6/65/Forest_Hills_(March_2018).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-893705",
-      "title": "Down to Earth Park Slope Farmers Market",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "park-slope",
-      "area": "4th Street, 5th Avenue to Dead End",
-      "coords": [
-        40.67219,
-        -73.98379
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "why": "Farmers Market on 4th Street in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.67219&mlon=-73.98379#map=18/40.67219/-73.98379",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "a/a3/Park_Slope_-_Brooklyn_(55268725540).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-898942",
-      "title": "Carroll Gardens Greenmarket Sunday",
-      "emoji": "🥕",
-      "type": "event",
-      "categories": [
-        "market"
-      ],
-      "zone": "carroll-gardens-cobble-hill-gowanus-red-hook",
-      "area": "Carroll Street, Smith Street to Court Street",
-      "coords": [
-        40.6806,
-        -73.99536
-      ],
-      "start": "2026-12-20",
-      "end": "2027-01-17",
-      "days": [
-        0
-      ],
-      "why": "Farmers Market on Carroll Street in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.6806&mlon=-73.99536#map=18/40.6806/-73.99536",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "2/2e/Carroll_Gardens_Clin4_gardens_jeh.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "permits-992389",
-      "title": "NYE x America 250 Activation",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "midtown-times-square",
-      "area": "Broadway, West 42nd Street to West 43rd Street",
-      "coords": [
-        40.7562,
-        -73.98629
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-29",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        6
-      ],
-      "why": "Plaza Partner Event on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.7562&mlon=-73.98629#map=18/40.7562/-73.98629",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3
-    },
-    {
-      "id": "permits-959488",
-      "title": "Queens Dominican Family Winter Festival",
-      "emoji": "🎉",
-      "type": "event",
-      "categories": [
-        "festival"
-      ],
-      "zone": "north-corona",
-      "area": "Junction Boulevard, Roosevelt Avenue to 37th Avenue",
-      "coords": [
-        40.75035,
-        -73.87013
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "why": "Single Block Festival on Junction Boulevard in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
-      "url": "https://www.openstreetmap.org/?mlat=40.75035&mlon=-73.87013#map=18/40.75035/-73.87013",
-      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
-      "indoor": false,
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "b/b1/Corona_Av,_108_St,_and_52_Av.JPG",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtFgk953qIoK6V8rN",
-      "title": "Why Do Bad Things Happen to Good People? | Reading Club: Book of Job",
-      "emoji": "📚",
-      "type": "event",
-      "categories": [
-        "books"
-      ],
-      "zone": "chinatown-two-bridges",
-      "area": "167 E Broadway, New York, NY 10002, USA",
-      "coords": [
-        40.7137184,
-        -73.98987180000002
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "why": "Why do bad things happen to good people? If we live virtuously, should we expect to live happily? How should we respond to suffering we have done nothing to deserve? Can we find consolation in a world that does not always seem just? Few works confront these questions more powerfully than the Book of Job. A righteous ma",
-      "url": "https://luma.com/8myxcl8k",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evttUMS4XvzmPEBus0",
-      "title": "[SOLD OUT] Capricorn Solstice Activation - Live in NYC",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "greenwich-village",
-      "area": "SKY TING YOGA – Yoga Studio in NOHO, 324 Lafayette St 4th floor, New York, NY 10",
-      "coords": [
-        40.725606299999995,
-        -73.99526139999999
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "why": "[SOLD OUT] Capricorn Solstice LIVE in NYC Close out 2026 with intention and make space for the future you actually want to create. An intimate, in-person Winter Solstice experience with Chris Corsini at Sky Ting, New York City. Address: 324 Lafayette St 4th floor, New York, NY 10012 Phone: +1 (646) 823-9642 Website: ht",
-      "url": "https://luma.com/cap-solstice",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "c/c4/Greenwich_Village_(27483343909).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtYFMQDBdhqs75ZSv",
-      "title": "Nueva York Navidad",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "east-harlem-north",
-      "area": "SAPOARA Restaurant & Bar, 2262 1st Ave 1st Floor, New York, NY 10035, USA",
-      "coords": [
-        40.7962117,
-        -73.9350637
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "why": "Artists for Puerto Rico and AM:PM Gallery invite you to Nueva York Navidad🎄a Nuyorican & Caribbean Christmas Market + Party in the heart of El Barrio! Join us for an evening of music, art, dancing and community as we celebrate the holidays and support our local artists and creatives. ✷ Holiday mercado ✷ DJ sets & live",
-      "url": "https://luma.com/zriac9pq",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "8/8a/East_Harlem_Skyline_(48200097101).jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtrWgcTabogEVqa9Y",
-      "title": "Play Date Presented by GROWN Magazine",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "clinton-hill",
-      "area": "Commune Cafe + Wine Bar, 415 Classon Ave, Brooklyn, NY 11238, USA",
-      "coords": [
-        40.686829499999995,
-        -73.95942000000001
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "why": "ready to find your new creative bestie? We're closing out the year with one more Play Date! Welcome back to our workshop & meet up series, connecting creatives with each other—and putting the fun back into creating. This year we're partnering with Inside Then Out to bring you guided a journaling session, courtesy of th",
-      "url": "https://luma.com/hbj0zjui",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "c/ce/Underwood_Park_Brooklyn_1302.JPG",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evtflHS5vRTadKV2N5",
-      "title": "Olive Tree Writing Club End of Year Party and Open Mic",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "gramercy",
-      "area": null,
-      "coords": [
-        40.739236647168596,
-        -73.98646469797839
-      ],
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "why": "Whether you’re a long time member or a writer that just moved to the city, let's celebrate the end of the year with the Olive Tree Writing Club! 🎉🌲 We'll start the evening with an open mic, then we'll hang out over some snacks and drinks. 🥂 And since it's getting cold out there, come fitted in your fave knitwear. 🧶",
-      "url": "https://luma.com/otwc-6qkz",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "0/0d/Gramercy-park-2007.jpg",
-      "ik": "c"
-    },
     {
       "id": "permits-934024",
       "title": "Tienda de Pueblo",
@@ -387,7 +33,7 @@
       "why": "Open Street Partner Event on 34th Avenue in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.7533&mlon=-73.88922#map=18/40.7533/-73.88922",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -413,12 +59,43 @@
       "why": "Plaza Event on East 8th Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.72997&mlon=-73.99093#map=18/40.72997/-73.99093",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "c/c4/Greenwich_Village_(27483343909).jpg",
       "ik": "c"
+    },
+    {
+      "id": "permits-992389",
+      "title": "NYE x America 250 Activation",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "midtown-times-square",
+      "area": "Broadway, West 42nd Street to West 43rd Street",
+      "coords": [
+        40.7562,
+        -73.98629
+      ],
+      "start": "2026-12-21",
+      "end": "2026-12-29",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "why": "Plaza Partner Event on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.7562&mlon=-73.98629#map=18/40.7562/-73.98629",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-21",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3
     },
     {
       "id": "luma-evtliZAjYZwH7US9LF",
@@ -439,7 +116,7 @@
       "why": "SAFETY IN SOLIDARITY A Community Self-Defense & Empowerment Initiative Everyone deserves to make it home safely. In honor of Chef Jacky Liang, whose life was tragically cut short following a violent assault on his commute home, Cat Darling Agency and Asian American Collective are coming together to turn collective grie",
       "url": "https://luma.com/e4nblf10",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "b/b9/Orchard_St_looking_south_at_Rivington_St.jpg",
@@ -464,7 +141,7 @@
       "why": "Farmers Market on Fort Washington Avenue in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.84249&mlon=-73.94215#map=18/40.84249/-73.94215",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -490,10 +167,40 @@
       "why": "What if you’ve still got a new best friend left to meet in 2026? Familiar Strangers is our last get-together of the year, hosted with Orova at their West Village café. We’ll have nostalgic games, hot chocolate, flatbreads and little bites, with plenty of time to unwind. Come on your own or bring a friend. You don’t nee",
       "url": "https://luma.com/AnchorFamiliarStrangers",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "9/9d/2_Horatio_Street_NYC_Summer_from_the_North.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-898922",
+      "title": "Columbia Thursday Sunday Greenmarket",
+      "emoji": "🥕",
+      "type": "event",
+      "categories": [
+        "market"
+      ],
+      "zone": "morningside-heights",
+      "area": "Broadway, West 113th Street to West 116th Street",
+      "coords": [
+        40.80705,
+        -73.9646
+      ],
+      "start": "2026-12-24",
+      "end": "2027-01-17",
+      "days": [
+        0,
+        4
+      ],
+      "why": "Farmers Market on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.80705&mlon=-73.9646#map=18/40.80705/-73.9646",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-21",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "e/e4/West_116th_Street_-_Morningside.jpg",
       "ik": "c"
     },
     {
@@ -518,7 +225,7 @@
       "why": "Farmers Market on East 82nd Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.77382&mlon=-73.95014#map=18/40.77382/-73.95014",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -547,11 +254,152 @@
       "why": "Farmers Market on Isham Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.86944&mlon=-73.92061#map=18/40.86944/-73.92061",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "0/0f/2018_Fort_Tryon_Park_-_view_of_Inwood_and_the_Bronx.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-898937",
+      "title": "Cortelyou Greenmarket Sunday",
+      "emoji": "🥕",
+      "type": "event",
+      "categories": [
+        "market"
+      ],
+      "zone": "flatbush-west-ditmas-park-parkville",
+      "area": "Cortelyou Road, Rugby Road to Argyle Road",
+      "coords": [
+        40.64063,
+        -73.96574
+      ],
+      "start": "2026-12-27",
+      "end": "2027-01-17",
+      "days": [
+        0
+      ],
+      "why": "Farmers Market on Cortelyou Road in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.64063&mlon=-73.96574#map=18/40.64063/-73.96574",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-21",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "f/f1/RPDC_Flatbush_jeh.JPG",
+      "ik": "c"
+    },
+    {
+      "id": "permits-898910",
+      "title": "Jackson Heights Greenmarket Sunday",
+      "emoji": "🥕",
+      "type": "event",
+      "categories": [
+        "market"
+      ],
+      "zone": "jackson-heights",
+      "area": "79th Street, Northern Boulevard to 34th Avenue",
+      "coords": [
+        40.75406,
+        -73.88793
+      ],
+      "start": "2026-12-27",
+      "end": "2027-01-17",
+      "days": [
+        0
+      ],
+      "why": "Farmers Market on 79th Street in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.75406&mlon=-73.88793#map=18/40.75406/-73.88793",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-21",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "1/14/74th_St_shopping_Jax_Hts_jeh.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-898942",
+      "title": "Carroll Gardens Greenmarket Sunday",
+      "emoji": "🥕",
+      "type": "event",
+      "categories": [
+        "market"
+      ],
+      "zone": "carroll-gardens-cobble-hill-gowanus-red-hook",
+      "area": "Carroll Street, Smith Street to Court Street",
+      "coords": [
+        40.6806,
+        -73.99536
+      ],
+      "start": "2026-12-27",
+      "end": "2027-01-17",
+      "days": [
+        0
+      ],
+      "why": "Farmers Market on Carroll Street in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.6806&mlon=-73.99536#map=18/40.6806/-73.99536",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-21",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "2/2e/Carroll_Gardens_Clin4_gardens_jeh.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "permits-898918",
+      "title": "Forest Hills Greenmarket Sunday",
+      "emoji": "🥕",
+      "type": "event",
+      "categories": [
+        "market"
+      ],
+      "zone": "forest-hills",
+      "area": "Queens Boulevard, 69th Road to 70th Avenue",
+      "coords": [
+        40.72251,
+        -73.84694
+      ],
+      "start": "2026-12-27",
+      "end": "2027-01-17",
+      "days": [
+        0
+      ],
+      "why": "Farmers Market on Queens Boulevard in Queens, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
+      "url": "https://www.openstreetmap.org/?mlat=40.72251&mlon=-73.84694#map=18/40.72251/-73.84694",
+      "source": "NYC Permitted Event Information — data.cityofnewyork.us",
+      "lastVerified": "2026-12-21",
+      "indoor": false,
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "6/65/Forest_Hills_(March_2018).jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtMqOsPZ0jSyqPANY",
+      "title": "test kitchen vol. 1 :: benefit for a small place 🍲",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "chinatown-two-bridges",
+      "area": "Below Grand, 52 Allen St, New York, NY 10002, USA",
+      "coords": [
+        40.7166737,
+        -73.991365
+      ],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "why": "test kitchen is a 12-hour fundraiser supporting a small place. From 10 AM to 10 PM on December 27th at Below Grand, every hour, on the hour, 12 artists, writers, cultural workers and their collaborators will share performances, screenings, readings, workshops and more. Beverages will be available for a small donation. ",
+      "url": "https://luma.com/tur4dov2",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-21",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
       "ik": "c"
     },
     {
@@ -573,7 +421,7 @@
       "why": "Plaza Partner Event on Broadway in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.7562&mlon=-73.98629#map=18/40.7562/-73.98629",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3
@@ -594,10 +442,10 @@
       ],
       "start": "2026-12-30",
       "end": "2026-12-30",
-      "why": "Staying in NYC for the holidays? Spend the evening with your West Coast family. If you’re sticking around the city between Christmas and New Year’s, come unwind, catch up, and celebrate the season with fellow alumni from across all 10 UC campuses. Whether you’re looking to make new friends or reconnect with familiar fa",
+      "why": "Staying in NYC for the holidays? Spend the evening with your West Coast University of California family. If you’re sticking around the city between Christmas and New Year’s, come unwind, catch up, and celebrate the season with fellow alumni from across all 10 UC campuses. Whether you’re looking to make new friends or r",
       "url": "https://luma.com/4qognesw",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "d/da/Lexington_and_E_36th.jpg",
@@ -622,7 +470,7 @@
       "why": "🀄✨ Wind Room Presents: Last Hand of the Year ✨🎄 Okay besties, listen up!! 🎀 We’re taking mahjong night back to our favorite Chinese restaurant, 100 Feast & Lounge, and it’s giving cozy, chaotic, and so delicious. 🥟🎄 Never touched a tile? No problem—we’re 100% beginner-friendly. Pull up a chair and learn from our e",
       "url": "https://luma.com/uqdw8vin",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
@@ -647,10 +495,35 @@
       "why": "THE WAR WE FORGOT: GARDEN OF MEMORY 21 Spring St, NYC OPENING NIGHT RECEPTION: 12/30.26 7:00PM-9PM Open Dec 30 – Jan 3 · 1–7:00 PM - In Korean shamanic tradition, a haewon-gut is a ritual held for those who died wrongful deaths, so their souls can finally rest. Between 1966 and 1971, South Korean troops killed Vietname",
       "url": "https://luma.com/pzvw4pqv",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "3/34/Cast_Iron_Grand_Crosby_jeh_crop.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtgx5YsrsxG0DbuNn",
+      "title": "A VIBE CALLED THE REALNESS • New Year's Eve Celebration @ The SpinnaVerse BK - Thursday, Dec 31st - 9PM",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "bushwick-west",
+      "area": null,
+      "coords": [
+        40.708270472242305,
+        -73.92853689092318
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "why": "Join Us On NYE • THURSDAY December 31, 2026 For ★A VIBE CALLED THE REALNESS★ New Year’s Eve Celebration + Danny Castro’s B-Day! • ★DJ SPINNA's THE REALNESS Meets A VIBE CALLED BLESSED★ Music By: DJ SPINNA + BLES-SED + JAHMEDICINE Hip Hop • R&B • House • Reggae • Dance Classics + More... @ The SPINNAVERSE - BK 11237 Doo",
+      "url": "https://luma.com/gs873q36",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-21",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "f/f9/Knickerbocker_south_of_park.jpg",
       "ik": "c"
     },
     {
@@ -675,7 +548,7 @@
       "why": "Farmers Market on 4th Street in Brooklyn, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.67219&mlon=-73.98379#map=18/40.67219/-73.98379",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
@@ -701,7 +574,7 @@
       "why": "Seven continents. One extraordinary journey. Join us for an exclusive New York City screening of Chasing Antarctica, a feature documentary following endurance athlete Connor Emeny's pursuit of becoming the first person to complete an iron-distance triathlon on all seven continents. The journey culminates in Antarctica,",
       "url": "https://luma.com/uwzzl9ny",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "8/8e/East_69th_Street_001.JPG",
@@ -726,7 +599,7 @@
       "why": "🀄️ This is your new mahj night. Join Not Your Mother’s Mahjong at Birdie’s in Williamsburg for dinner, drinks + American mahjong (aka American mahjongg or mah jongg). Whether you’ve never touched a tile, have been playing for years, or are somewhere in between, there’s a seat for you here. Come solo, bring a friend, m",
       "url": "https://luma.com/nymm-a7q4",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "e/ee/WilliamsburgBK.jpg",
@@ -751,7 +624,7 @@
       "why": "Vinyl Reading Rave at Open Book Club Inspired by the reading raves taking over Tokyo, I'm turning the Open Book Club studio into a nightclub for readers. Bring a book you’ve been meaning to finish, sink into a cozy floor cushion, and read under the mood lighting while a we play an ambient vinyl set. After an hour of qu",
       "url": "https://luma.com/t0oxvejj",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/ca/2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
@@ -779,36 +652,11 @@
       "why": "Farmers Market on West 97th Street in Manhattan, permitted by the Street Activity Permit Office. This is the city's permit, not a listing — it says where and when, and nothing about what it is like.",
       "url": "https://www.openstreetmap.org/?mlat=40.79415&mlon=-73.96845#map=18/40.79415/-73.96845",
       "source": "NYC Permitted Event Information — data.cityofnewyork.us",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "indoor": false,
       "quality": 3,
       "uniqueness": 3,
       "i": "c/cf/Upper_West_Side_2007.jpg",
-      "ik": "c"
-    },
-    {
-      "id": "luma-evteZCGwq4uqiFknXC",
-      "title": "Opening Night: Beneath the Surface with Base",
-      "emoji": "🫂",
-      "type": "event",
-      "categories": [
-        "community"
-      ],
-      "zone": "west-village",
-      "area": "ARTECHOUSE NYC, 439 W 15th St, New York, NY 10011, USA",
-      "coords": [
-        40.7426002,
-        -74.0065704
-      ],
-      "start": "2027-01-10",
-      "end": "2027-01-10",
-      "why": "Kick off NRF before the crowds do. At the beginning of NRF week, Base is hosting a special evening for 100 retail and brand leaders at ARTECHOUSE NYC, a century-old boiler room beneath Chelsea Market that’s been turned into one of the city’s most striking digital art spaces. Why “Beneath the Surface”? That’s where Base",
-      "url": "https://luma.com/ai58vybg",
-      "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
-      "quality": 3,
-      "uniqueness": 3,
-      "i": "9/9d/2_Horatio_Street_NYC_Summer_from_the_North.jpg",
       "ik": "c"
     },
     {
@@ -830,7 +678,7 @@
       "why": "Your favorite brands. After hours. Step inside Zero Bond’s fourth floor for a shopping night with a very good guest list. Explore curated retail activations from Catbird NYC, Caraway Home, and MALIN+GOETZ, meet the people behind the products, and catch up over cocktails and passed bites. MEET THE PARTICIPATING BRANDS C",
       "url": "https://luma.com/2ur02k5v",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "c/c4/Greenwich_Village_(27483343909).jpg",
@@ -855,7 +703,7 @@
       "why": "💌 You’re invited to America’s Largest Free Board Game Night. Featured by The New York Times and CNN, The New York Games has gone viral for bringing hundreds of people together through board games, conversation, and community! 🎁 The first 100 people through the door will receive a FREE copy of a secret game (while sup",
       "url": "https://luma.com/nh153sy5",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "f/f9/Chelsea1217.JPG",
@@ -880,11 +728,59 @@
       "why": "IN GLORIOUS SMELL-O-VISION! The True Story of the Godfather of Scented Cinema is a SCENTED documentary that tells the story of flamboyant Swiss scientist Hans Laube. His Smell-O-Vision! technology made its debut in 1960 with Scent of Mystery, a big-budget Hollywood whodunit with an all-star cast including Peter Lorre a",
       "url": "https://luma.com/uilw9ft9",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "3/34/Cast_Iron_Grand_Crosby_jeh_crop.jpg",
       "ik": "c"
+    },
+    {
+      "id": "luma-evt4g4S5Lm3yQDHkmV",
+      "title": "Artist Talk: Icons and Pop Art",
+      "emoji": "🖼️",
+      "type": "event",
+      "categories": [
+        "art"
+      ],
+      "zone": "upper-west-side-lincoln-square",
+      "area": "Fordham University at Lincoln Center, 113 W 60th St, New York, NY 10023, USA",
+      "coords": [
+        40.7710298,
+        -73.9850963
+      ],
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "why": "Join Nick Leeper, S.J., for an artist talk on his current exhibition at Fordham Lincoln Center, All Too Human. In these works, saints appear wearing the faces of celebrities and characters from mid-century pop culture. The mismatch is deliberate. Between the one named and the one pictured, a space opens: a chance to lo",
+      "url": "https://luma.com/bj2wnlgn",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-21",
+      "quality": 3,
+      "uniqueness": 3,
+      "i": "c/cf/Upper_West_Side_2007.jpg",
+      "ik": "c"
+    },
+    {
+      "id": "luma-evtt3FmkhmbQnUGH0h",
+      "title": "Creative Idealist Jam",
+      "emoji": "🫂",
+      "type": "event",
+      "categories": [
+        "community"
+      ],
+      "zone": "midtown-times-square",
+      "area": "389 5th Ave, New York, NY 10016, USA",
+      "coords": [
+        40.7497348,
+        -73.9832115
+      ],
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "why": "You're invited to the Creative Idealist Jam! Open to ALL Creatives: Painters, Illustrators, Animators, Designers, Photographers, Filmmakers, and Sculptors. This is a day for imagining a better world, connecting with other socially-engaged artists, and broadening your positive impact in our community. What to Expect: Co",
+      "url": "https://luma.com/idealist-u1tb",
+      "source": "Luma — New York",
+      "lastVerified": "2026-12-21",
+      "quality": 3,
+      "uniqueness": 3
     },
     {
       "id": "luma-evtHnDbyoKEAapogy1",
@@ -905,7 +801,7 @@
       "why": "An afternoon of storytelling, connection, cultural celebration, and new beginnings. In Vietnamese culture, the days leading up to Tết, the Lunar New Year, are a time to clear away the old, honor where we come from, and make room for new possibilities. But what about the things we’ve been carrying within ourselves for y",
       "url": "https://luma.com/vh2yn9nq",
       "source": "Luma — New York",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "quality": 3,
       "uniqueness": 3,
       "i": "1/10/Empire_State_Building_with_1WTC_in_background.png",
